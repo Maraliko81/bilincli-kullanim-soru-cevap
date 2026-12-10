@@ -1,0 +1,3244 @@
+{
+ "version": "1.0",
+ "title": "Teknolojinin Bilinçli Kullanımı",
+ "cats": {
+  "giris": "Giriş ve Dijital Ebeveynlik",
+  "beyin": "Beyin Gelişimi ve Rol Model",
+  "risk": "Teknolojinin Riskleri",
+  "fayda": "Teknolojinin Faydaları",
+  "yapitasi": "7 Gelişim Yapıtaşı",
+  "ekran": "Ekran Süresi ve Fiziksel Aktivite",
+  "uyku": "Uyku",
+  "ofke": "Tekno-Öfke Nöbetleri",
+  "alan": "Teknolojisiz Zaman ve Alanlar",
+  "ipucu": "Genel İpuçları",
+  "yas": "Yaşa Göre Öneriler",
+  "bagimlilik": "Tehlike İşaretleri",
+  "ergen": "13 Yaş ve Üstü (Ergenler)",
+  "ek": "Ek Bilgiler (Güncel Kaynaklar)"
+ },
+ "qa": [
+  {
+   "id": "g1",
+   "cat": "giris",
+   "q": "Sunumun konusu ve amacı nedir?",
+   "alt": [
+    "bu sunum ne anlatıyor",
+    "sunumun amacı ne",
+    "teknolojinin bilinçli kullanımı nedir",
+    "eğitimin amacı nedir",
+    "sunum hakkında bilgi ver",
+    "ne anlatılıyor"
+   ],
+   "kw": [
+    "amaç",
+    "konu",
+    "sunum",
+    "giriş",
+    "araştırma"
+   ],
+   "a": "Sunumun adı **Teknolojinin Bilinçli Kullanımı – Dijital Çağda Ebeveyn Olmak**.\n\nAmaç, araştırmaya dayalı bilgilerle ebeveynlerin dijital ortamda — tableti yasaklamadan, internet bağlantısını kesmeden ya da televizyonun fişini çekmeden — nasıl çocuk yetiştireceklerini anlamalarına yardımcı olmaktır.\n\nAyrıca çocuk gelişimine dair **yedi temel yapıtaşını** teknolojinin nasıl destekleyebileceği ya da engelleyebileceği ana hatlarıyla ele alınır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g2",
+   "cat": "giris",
+   "q": "Dijital dünyadan uzak durmak bir seçenek mi?",
+   "alt": [
+    "teknolojiyi tamamen yasaklamalı mıyız",
+    "çocuğu teknolojiden uzak tutmalı mıyım",
+    "teknolojiyi yasaklamak doğru mu",
+    "tableti yasaklasam olur mu",
+    "teknolojiyi sevmesek de"
+   ],
+   "kw": [
+    "yasak",
+    "uzak",
+    "seçenek",
+    "dijital dünya",
+    "yasaklamak"
+   ],
+   "a": "Hayır. Sunuma göre teknolojiyi sevsek de sevmesek de çocuklarımız zaten dijital bir dünyada yaşıyor ve **dijital olandan uzak durmak bir seçenek değil.**\n\nYapılması gereken; çocukluğun değerini korurken teknolojiyi çocukların hayatında etkin, sağlıklı ve faydalı biçimde kullanmanın yolunu birlikte bulmaktır. Sunumun mesajı: **“Tetikte olun ama paniğe kapılmayın.”** Çocukların, onların teknoloji mentörü olmamıza ihtiyacı var.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g3",
+   "cat": "giris",
+   "q": "Dijital ebeveynlik nedir, ebeveynlerin dijital alışkanlıkları nelerdir?",
+   "alt": [
+    "dijital ebeveynlik",
+    "ebeveynlerin dijital alışkanlıkları",
+    "paylaşan ebeveyn nedir",
+    "tekno ihmal nedir",
+    "anıları kaybetme korkusu nedir",
+    "sharenting"
+   ],
+   "kw": [
+    "dijital ebeveynlik",
+    "paylaşan ebeveyn",
+    "tekno-ihmal",
+    "teknoihmal",
+    "anı",
+    "paylaşım",
+    "alışkanlık"
+   ],
+   "a": "Sunumda ebeveynlere “Sizin dijital alışkanlıklarınız neler?” diye sorulur ve üç yaygın alışkanlık öne çıkarılır:\n\n- **Paylaşan ebeveyn:** Çocuklarımızın önemli anlarını internette aşırı paylaşmamız.\n- **Tekno-ihmal:** Dijital cihazlarımıza kendimizi kaptırıp çocuklarımıza yeterli dikkati vermememiz.\n- **Anıları kaybetme korkusu:** Çocuğumuzun gelişiminin her anını akıllı telefonumuzla çekmek istememiz ve bu yüzden anı dolu dolu yaşayamamamız.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g4",
+   "cat": "giris",
+   "q": "Tekno-ihmal nedir?",
+   "alt": [
+    "tekno ihmal ne demek",
+    "teknoihmal",
+    "telefona dalıp çocuğu ihmal etmek",
+    "technoference"
+   ],
+   "kw": [
+    "tekno-ihmal",
+    "ihmal",
+    "dikkat"
+   ],
+   "a": "**Tekno-ihmal**, ebeveynlerin dijital cihazlarına kendilerini kaptırıp çocuklarına yeterli dikkati verememesidir.\n\nSunumda bunun özellikle bebeklik döneminde önemli olduğu vurgulanır: örneğin beslenme sırasında sürekli telefona bakmak, bebeğin ihtiyaç duyduğu göz temasını ve “yüz haritası çıkarma” fırsatını azaltır. Ebeveynin telefon kullanımı çocuk tarafından da izlenir ve taklit edilir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g5",
+   "cat": "giris",
+   "q": "Paylaşan ebeveyn (sharenting) ne demek ve nelere dikkat etmeli?",
+   "alt": [
+    "çocuğumun fotoğrafını paylaşmalı mıyım",
+    "çocuğun fotoğraflarını sosyal medyada paylaşmak",
+    "sharenting nedir",
+    "paylaşan ebeveyn"
+   ],
+   "kw": [
+    "paylaşan",
+    "fotoğraf",
+    "paylaşım",
+    "sharenting",
+    "mahremiyet"
+   ],
+   "a": "Sunumda **paylaşan ebeveyn**, çocuklarımızın önemli anlarını internette aşırı paylaşmamız olarak tanımlanır.\n\nPratik öneriler (genel çocuk güvenliği önerileri):\n- Paylaşmadan önce “Bu fotoğraf çocuğum büyüyünce onu rahatsız eder mi?” diye sorun.\n- Okul adı, konum, ev adresi gibi bilgileri gösteren kareleri paylaşmayın.\n- Hesabınızı gizli tutun ve kimlerin gördüğünü sınırlayın.\n- Çocuk büyüdükçe paylaşım öncesi onun da iznini alın.",
+   "src": "sunum",
+   "srcNote": "Tanım sunumdan; pratik öneriler genel çocuk mahremiyeti ilkelerinden.",
+   "ages": []
+  },
+  {
+   "id": "g6",
+   "cat": "giris",
+   "q": "Tetikte olun ama paniğe kapılmayın ne anlama geliyor?",
+   "alt": [
+    "tetikte olun ama paniğe kapılmayın",
+    "paniğe kapılmalı mıyız",
+    "teknoloji mentörü",
+    "çocuklara teknoloji mentörü olmak"
+   ],
+   "kw": [
+    "tetikte",
+    "panik",
+    "mentör",
+    "rehber"
+   ],
+   "a": "Sunumdaki bu mesaj, teknolojinin risklerinin farkında olup **korku ve yasaklarla değil rehberlikle** yaklaşmayı anlatır.\n\nDijital bir dünyada nasıl yaşayacakları ve gelişecekleri konusunda çocukların sağlıklı ve faydalı alışkanlıklar edinmesine yol gösterici olabiliriz. **Çocukların, onların teknoloji mentörleri olmamıza ihtiyacı var.**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g7",
+   "cat": "giris",
+   "q": "Warren Buckleitner teknoloji hakkında ne söylüyor?",
+   "alt": [
+    "teknoloji gübre gibi",
+    "gübre benzetmesi",
+    "buckleitner",
+    "teknoloji gübre gibidir sözü"
+   ],
+   "kw": [
+    "buckleitner",
+    "gübre",
+    "bitki",
+    "söz",
+    "alıntı"
+   ],
+   "a": "Çocuk ve teknoloji ilişkisi üzerine çalışan uzman **Warren Buckleitner** şöyle der:\n\n> “Teknoloji gübre gibi. Doğru zamanda azıcık kullanırsanız bitki serpilir. Çok fazla ya da yanlış türde kullanırsanız bitkiyi kurutursunuz.”\n\nYani mesele teknolojinin var ya da yok olması değil; **doğru zamanda, doğru miktarda ve doğru türde** kullanılmasıdır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g8",
+   "cat": "giris",
+   "q": "Sunumu kim hazırladı?",
+   "alt": [
+    "hazırlayan kim",
+    "sunumu hazırlayan",
+    "maral anadol kimdir",
+    "konuşmacı kim"
+   ],
+   "kw": [
+    "hazırlayan",
+    "maral",
+    "anadol"
+   ],
+   "a": "Sunum **Maral ANADOL** tarafından hazırlanmıştır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "g9",
+   "cat": "giris",
+   "q": "Sunumda hangi kitap öneriliyor?",
+   "alt": [
+    "kitap önerisi",
+    "hangi kitabı okumalıyım",
+    "kristy goodwin kitabı",
+    "dijital dünyada çocuk büyütmek",
+    "kaynak kitap"
+   ],
+   "kw": [
+    "kitap",
+    "öneri",
+    "goodwin",
+    "kristy",
+    "kaynak"
+   ],
+   "a": "Sunumda **Kristy Goodwin**'in **“Dijital Dünyada Çocuk Büyütmek – Teknolojiyi Doğru Kullanmanın Yolları”** kitabı önerilmektedir.\n\nKristy Goodwin, çocuklar ve teknoloji üzerine çalışan bir araştırmacı ve öğretmendir; sunumdaki pek çok bilgi ve öneri bu çalışmaya dayanır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "b1",
+   "cat": "beyin",
+   "q": "Ayna nöronlar nedir?",
+   "alt": [
+    "ayna nöron",
+    "ayna nöronlar ne işe yarar",
+    "çocuklar neden taklit eder",
+    "taklit",
+    "mirror neurons"
+   ],
+   "kw": [
+    "ayna",
+    "nöron",
+    "taklit",
+    "gözlem"
+   ],
+   "a": "Sunuma göre **ayna nöronlar** sayesinde bebekler ve çocuklar anne-babalarının yaptığı her şeyi taklit eder.\n\n- Çocukların gözlemlediği eylemler, daha sonra o görevi yapmaları gerektiğinde kullanılmak üzere beyinlerinde depolanır.\n- İnsanların becerileri bu kadar hızlı kapmasının sebebi budur; doğumdan itibaren başkalarıyla etkileşim kuracak ve onları taklit edecek şekilde donatılmışızdır.\n\nBu yüzden çocukların ekranda neler izlediğine ve **bizim onların yanında teknolojiyi nasıl kullandığımıza** dikkat etmeliyiz.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "b2",
+   "rel": [
+    "b1",
+    "g4",
+    "i0"
+   ],
+   "cat": "beyin",
+   "q": "Çocuğum beni taklit ediyor; telefon kullanımımda anne-baba olarak ne yapmalıyım?",
+   "alt": [
+    "rol model",
+    "çocuk beni taklit ediyor",
+    "benim telefon kullanımım çocuğumu etkiler mi",
+    "ebeveyn örnek olmak",
+    "anne babanın telefon kullanımı",
+    "model olmak",
+    "ben telefon kullanırsam çocuk beni taklit eder",
+    "cep telefonu kullanırsam çocuğum taklit eder ne yapmalıyım",
+    "anne baba ne yapmalı telefon",
+    "yetişkinler telefon kullanırken nelere dikkat etmeli",
+    "ebeveynin telefon kullanımı",
+    "çocuğun yanında telefon kullanmak",
+    "kendi ekran kullanımımı nasıl düzenlerim",
+    "ebeveyn olarak nasıl örnek olurum",
+    "ebeveynin rol model olması"
+   ],
+   "kw": [
+    "rol model",
+    "örnek",
+    "taklit",
+    "alışkanlık",
+    "ebeveyn",
+    "model",
+    "anne",
+    "baba",
+    "yetişkin",
+    "kendi telefonum"
+   ],
+   "a": "Sunuma göre çocuklar **ayna nöronlar** sayesinde anne-babalarının yaptığı her şeyi taklit eder. Sık sık telefonu kontrol etmemiz ya da saatlerce televizyon izlememiz gibi alışkanlıklarımız **sürekli dikkatle izlenir ve taklit edilir.** Bu yüzden çocuklarımızın yanında teknolojiyi nasıl kullandığımız, onların teknolojiyle ne yaptığı kadar önemlidir.\n\n**Anne-baba olarak yapılabilecekler:**\n- **Sağlıklı medya alışkanlıklarına kendiniz örnek olun.** Çocuğunuzdan beklediğiniz kurala önce siz uyun.\n- Çocuklarınızın yanında telefon ve cihaz kullanımınıza **net sınırlar koyun.**\n- **Yeşil zamanınızla ekran zamanınızı dengeleyin.** Doğada ve açık havada birlikte vakit geçirin.\n- **Tekno-ihmalden kaçının:** Çocuğunuzla birlikteyken, özellikle bebeği beslerken ya da oyun oynarken telefona dalmayın. Çocuğun göz temasına ve ilginize ihtiyacı var.\n- **Ekransız zaman ve alanlara siz de uyun:** Yemek masası ve yatak odası sizin için de telefonsuz olsun; uykudan önceki 90 dakikada siz de ekranı bırakın.\n- **Kullanılmadığında cihazları kapatın**, kimse izlemiyorsa televizyonu kapatın (arka planda açık televizyon dil gelişimini olumsuz etkiler).\n- **Anı yaşayın:** Her anı telefonla çekme isteğine (anıları kaybetme korkusu) ve aşırı paylaşıma dikkat edin.\n- Telefonu kullanmanız gerektiğinde **neden kullandığınızı söyleyin** (ör. “Babaannene mesaj atıyorum, sonra oyuna döneceğim”). Böylece çocuk teknolojinin **bir oyuncak değil, araç** olduğunu görür.\n\nSunumun dediği gibi: “Söylemek yapmaktan kolay”. Ama çocuklara cihazlardan nasıl kopacaklarını öğretmenin en etkili yolu, bunu onlara **yaşayarak göstermektir.**",
+   "src": "sunum",
+   "srcNote": "Öneriler sunumdan; telefon kullanırken nedenini söyleme önerisi ek öneridir.",
+   "ages": []
+  },
+  {
+   "id": "ad1",
+   "rel": [
+    "b2",
+    "g4",
+    "u1"
+   ],
+   "cat": "beyin",
+   "q": "Bir yetişkin (ebeveyn) olarak teknolojik aletleri nasıl ve ne kadar süre kullanmalıyız?",
+   "alt": [
+    "bir yetişkin olarak biz teknolojik aletleri nasıl kullanmalıyız",
+    "yetişkinler teknolojiyi nasıl kullanmalı",
+    "yetişkin ne kadar ekran kullanmalı",
+    "yetişkinler için ekran süresi",
+    "ebeveyn olarak teknolojiyi nasıl kullanmalıyım",
+    "anne baba ne kadar telefon kullanmalı",
+    "biz ne kadar telefon kullanmalıyız",
+    "yetişkin hangi teknolojik aletleri kullanmalı",
+    "kendi ekran süremi nasıl ayarlarım",
+    "yetişkinler için teknoloji önerileri"
+   ],
+   "kw": [
+    "yetişkin",
+    "yetişkinler",
+    "ebeveyn olarak",
+    "biz",
+    "kendi kullanımım",
+    "anne baba"
+   ],
+   "a": "Sunum yetişkinler için belirli bir **saat sınırı vermez**; çünkü odak noktası, bizim teknoloji kullanımımızın çocuklara nasıl **örnek** olduğudur. Çocuklar ayna nöronlar sayesinde yetişkinlerin yaptığı her şeyi izler ve taklit eder; telefonumuzu ne sıklıkla kontrol ettiğimiz de buna dahildir.\n\nBir yetişkin olarak sunumun önerileri:\n\n- **Örnek olun:** Çocukların yanında telefon ve cihaz kullanımınıza **net sınırlar** koyun.\n- **Dengeyi kurun:** **Yeşil zamanınızla** (doğada, açık havada geçen zaman) ekran zamanınızı dengeleyin.\n- **Tekno-ihmalden kaçının:** Çocuğunuzla birlikteyken, özellikle bebeği beslerken ve oyun oynarken telefona dalmayın.\n- **Ekransız zaman ve alanlar sizin için de geçerli:** Yemek masası ve yatak odası telefonsuz olsun, uykudan önceki **90 dakika** ekranı bırakın. Sunumdaki tabloya göre yetişkinler **7-9 saat** uyumalıdır.\n- **Anı yaşayın:** Her anı telefonla çekme isteğine ve çocuğunuzun fotoğraflarını aşırı paylaşmaya dikkat edin.\n- **Dikkatinizi koruyun:** Bildirimleri kapatın, **tek işe** odaklanın; uzun ekran kullanımında **20-20-20 kuralını** uygulayın.\n- **Kullanmadığınızda kapatın:** Kimse izlemiyorsa televizyonu kapatın; arka planda açık medya aile içi sohbeti azaltır.\n\n**Ne kadar süre?** İş için gereken kullanım dışında, boş zamandaki ekran kullanımınızı bilinçli olarak sınırlayın; özellikle çocuklarınızla birlikteyken ekranı en aza indirin. Sunumun deyişiyle: “Söylemek yapmaktan kolay”, ama çocuklara cihazlardan kopmayı öğretmenin en etkili yolu bunu onlara yaşayarak göstermektir.",
+   "src": "sunum",
+   "srcNote": "Rol model, tekno-ihmal, yeşil zaman, uyku tablosu ve teknolojisiz alanlar bölümlerinden derlenmiştir; “ne kadar süre” bölümü ek öneridir.",
+   "ages": []
+  },
+  {
+   "id": "b3",
+   "cat": "beyin",
+   "q": "Çocukların süper kahraman taklit etmesinin teknolojiyle ilgisi nedir?",
+   "alt": [
+    "süper kahraman",
+    "çizgi film karakterlerini taklit",
+    "peri karakterleri",
+    "ekranda gördüklerini taklit ediyor"
+   ],
+   "kw": [
+    "süper kahraman",
+    "karakter",
+    "film",
+    "taklit"
+   ],
+   "a": "Çocuklar filmlerde gördükleri süper kahramanların ya da peri karakterlerinin rolüne bu yüzden — ayna nöronlar ve taklit yeteneği sayesinde — bürünür.\n\nBeyinleri taklit edecek şekilde hazırlandığı için televizyon, sinema, bilgisayar oyunları, internet siteleri ve uygulamalar aracılığıyla **neler aldıkları konusunda çok dikkatli olmalıyız.**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "b4",
+   "cat": "beyin",
+   "q": "İlk beş yıl beyin gelişimi için neden kritiktir?",
+   "alt": [
+    "ilk 5 yıl",
+    "erken çocukluk beyin gelişimi",
+    "beyin gelişimi",
+    "nöral bağlantılar",
+    "saniyede kaç bağlantı",
+    "yüzde 80",
+    "üç yaşına kadar beyin"
+   ],
+   "kw": [
+    "beyin",
+    "nöral",
+    "bağlantı",
+    "ilk beş yıl",
+    "gelişim",
+    "yüzde",
+    "700"
+   ],
+   "a": "Sunuma göre bir çocuğun hayatının **ilk beş yılı beyin gelişimi için kesinlikle çok kritiktir:**\n\n- Bir çocuğun nöral yollarının (beyindeki bağlantıların) **yüzde 80'i çocuk üç yaşına geldiğinde** oluşmuş olur.\n- **Her saniyede 700 nöral bağlantı** kurulur.\n- Bu bağlantılar çocuğun yaşadığı deneyimler ile yetiştiği çevre arasındaki ilişkiyle oluşur ve öğrenme, davranış, sosyal ve sağlık akıbetini belirleyen temel beyin yapısını kurar.\n\nBu yüzden erken yaşlardaki dijital deneyimlerin çocuğun tüm gelişimine, sağlığına ve refahına güçlü bir etkisi olabileceğini göz önünde bulundurmalıyız.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "b5",
+   "cat": "beyin",
+   "q": "Beyin yapısının ne kadarı ilk iki yılda oluşur?",
+   "alt": [
+    "ilk iki yıl",
+    "yüzde seksen beş",
+    "yüzde 85",
+    "0-2 yaş beyin"
+   ],
+   "kw": [
+    "yüzde",
+    "85",
+    "seksen beş",
+    "iki yıl",
+    "beyin yapısı"
+   ],
+   "ages": [
+    "0-2"
+   ],
+   "a": "Sunumun 0-2 yaş bölümüne göre **beyin yapısının yüzde seksen beşi ilk iki yılda oluşur.** Bu nedenle çocuğun olası en iyi başlangıcı yapmasını sağlamalı ve mümkün olduğunca ekransız zamanlar sunmalıyız (ara sıra ekran kullanırsanız da kendinizi suçlu hissetmeyin).",
+   "src": "sunum"
+  },
+  {
+   "id": "b6",
+   "cat": "beyin",
+   "q": "Prefrontal korteks nedir ve teknoloji onu nasıl etkiler?",
+   "alt": [
+    "prefrontal korteks",
+    "beynin ceo su",
+    "aşırı uyarılma",
+    "beyin duyusal bölge"
+   ],
+   "kw": [
+    "prefrontal",
+    "korteks",
+    "ceo",
+    "duyusal",
+    "uyarılma"
+   ],
+   "a": "Sunuma göre gelişim önce beynin **duyusal ve motor bölgelerinde** (primer bölge) başlar ve zamanla yavaşça **prefrontal kortekse** ilerler. Prefrontal korteks; dürtü kontrolü ve işler bellek gibi üst düzey becerilerin yer aldığı, beynin en son oluşan kısmıdır (**“beynin CEO'su”**).\n\nUzmanlar, teknolojinin prefrontal korteks seslerin ve görüntülerin dijital hücumuyla başa çıkmaya hazır olmadan önce beynin duyusal bölgesini **aşırı uyarabileceğinden** endişe etmektedir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "d1",
+   "rel": [
+    "d2",
+    "i7",
+    "b2"
+   ],
+   "cat": "risk",
+   "q": "iPad, iPhone gibi kanıksanmış teknolojik aletleri çocuklara vermek doğru mu?",
+   "alt": [
+    "kanıksanmış teknolojik aletler",
+    "kanıksanmış aletler nelerdir",
+    "ipad çocuğa verilir mi",
+    "iphone çocuğa verilir mi",
+    "çocuğuma ipad vermeli miyim",
+    "çocuğuma iphone almalı mıyım",
+    "samsung tablet çocuk",
+    "akıllı saat çocuk",
+    "apple watch çocuk",
+    "playstation çocuk",
+    "nintendo switch çocuk",
+    "ipod çocuk",
+    "teknolojik aletler oyuncak mı",
+    "marka önemli mi",
+    "hangi tablet çocuk için uygun",
+    "teknolojik aletleri kanıksamak"
+   ],
+   "kw": [
+    "ipad",
+    "iphone",
+    "ipod",
+    "samsung",
+    "galaxy",
+    "apple watch",
+    "akıllı saat",
+    "playstation",
+    "nintendo",
+    "switch",
+    "kanıksanmış",
+    "kanıksama",
+    "marka",
+    "alet",
+    "teknolojik alet"
+   ],
+   "a": "iPad, iPhone, Samsung Galaxy telefon ve tabletler, Apple Watch gibi akıllı saatler, PlayStation ve Nintendo Switch gibi oyun konsolları, akıllı televizyonlar ve sesli asistanlar evlerimizde o kadar sıradan hale geldi ki, onları çocuğumuzun eline verirken artık düşünmüyoruz bile. Sunum bu cihazların **bir hediye ya da oyuncak değil, bir araç** olduğunu vurgular.\n\n- **Kanıksama tuzağı:** Cihaz her an elimizde olduğu için çocuğun eline geçmesi de olağan görünür. Oysa aşırı uyarılma, temel gelişim deneyimlerinin yerini alma ve zararlı içerik gibi riskler bu cihazların her biri için geçerlidir.\n- **Marka değil, kullanım biçimi önemli:** En yeni iPad de en eski telefon da aynı soruları gerektirir: Neden, ne zaman, nerede, ne kadar ve kiminle?\n- **Önce biz örnek olalım:** Telefonumuzu yemek masasında ters çevirmek, akıllı saatimizin bildirimlerini kapatmak çocuğa verebileceğimiz en güçlü mesajdır.\n\nBu cihazların hangi durumlarda hiç kullanılmaması gerektiğini de sorabilirsiniz.",
+   "src": "sunum",
+   "srcNote": "Sunuma eklenen “Kanıksanmış Teknolojik Aletler” slaytından; marka adları yalnızca örnek amaçlıdır.",
+   "ages": []
+  },
+  {
+   "id": "d2",
+   "rel": [
+    "d1",
+    "a1",
+    "k02"
+   ],
+   "cat": "risk",
+   "q": "iPad, iPhone, akıllı saat gibi aletler hangi durumlarda kullanılmamalı?",
+   "alt": [
+    "bu aletler hangi durumlarda kullanılmamalı",
+    "ipad hangi durumlarda kullanılmamalı",
+    "telefon hangi durumlarda kullanılmamalı",
+    "tablet ne zaman kullanılmamalı",
+    "teknolojik aletler ne zaman kullanılmamalı",
+    "akıllı saat ne zaman çıkarılmalı",
+    "playstation ne zaman oynanmamalı",
+    "kanıksanmış aletler ne zaman kullanılmamalı",
+    "ipadi ne zaman vermemeliyim"
+   ],
+   "kw": [
+    "kullanılmamalı",
+    "kullanmamalı",
+    "ne zaman kullanılmaz",
+    "ipad",
+    "iphone",
+    "tablet",
+    "akıllı saat",
+    "playstation",
+    "switch"
+   ],
+   "a": "Sunuma eklenen “Bu aletler hangi durumlarda kullanılmamalı?” slaytına göre:\n\n- **0-2 yaşta:** iPad ya da iPhone’da video izletmek önerilmez; gerçekten gerekiyorsa günde en fazla 10-15 dakika ve birlikte.\n- **Yemek yerken:** Tablette çizgi film açarak yemek yedirmeyin; yemek masası teknolojisiz kalsın.\n- **Yatak odasında ve uykudan önce:** Telefon, tablet ve akıllı saat yatak odasına girmesin; uykudan önceki 90 dakika ekran yok.\n- **Dijital emzik olarak:** Çocuk ağladığında ya da sıkıldığında telefonu eline tutuşturmayın; duygularıyla başa çıkmasına fırsat verin.\n- **Oyun sırasında:** Arka planda açık akıllı TV ya da YouTube dil gelişimini olumsuz etkiler; kullanılmayan cihazı kapatın.\n- **Okuldan önce:** PlayStation, Switch ya da telefondaki hızlı aksiyonlu oyunlar beyni aşırı uyarır.\n- **Denetimsiz:** 8-12 yaşta iPhone ya da tableti ebeveyn denetimi, ortak alan kuralı ve yazılı aile sözleşmesi olmadan vermeyin.",
+   "src": "sunum",
+   "srcNote": "Sunuma eklenen “Bu Aletler Hangi Durumlarda Kullanılmamalı?” slaytından.",
+   "ages": []
+  },
+  {
+   "id": "r1",
+   "cat": "risk",
+   "q": "Teknolojinin çocuklar üzerindeki olumsuz etkileri nelerdir?",
+   "alt": [
+    "teknolojinin zararları",
+    "teknoloji neye sebep olabilir",
+    "teknolojinin riskleri",
+    "ekranın zararları",
+    "teknolojinin kötü yanları",
+    "teknolojinin çocuklara etkisi",
+    "teknoloji çocuklara zarar verir mi",
+    "teknoloji gelişimi nasıl etkiler",
+    "teknolojinin gelişime etkisi",
+    "teknoloji çocuk gelişimini etkiler mi"
+   ],
+   "kw": [
+    "zarar",
+    "risk",
+    "olumsuz",
+    "etki",
+    "sebep",
+    "tehlike"
+   ],
+   "a": "Sunumda “Teknoloji şunlara sebep olabilir” başlığı altında dört risk sıralanır:\n\n- **Geleneksel gelişim gidişatının sekteye uğraması:** Teknoloji, prefrontal korteks hazır olmadan beynin duyusal bölgesini aşırı uyarabilir.\n- **Temel gelişim deneyimlerinin yerini alması:** Doğru kullanılmazsa ilişkiler, dil, uyku, oyun ve fiziksel hareket zarar görebilir.\n- **Zararlı içeriğe maruz kalma:** Pornografi, şiddet, korkutucu içerik veya sağlıksız beden görüntüleri gelişimi olumsuz etkileyebilir.\n- **Sağlık riskleri:** Aşırı ve uygunsuz ekran kullanımı kilo, uyku, görme, işitme ve duruşu etkileyebilir.\n\nÇözüm: Teknolojiyi dikkatle seçip yönetmek ve kendimizi sağlam rol modeller olarak ortaya koymak.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r2",
+   "cat": "risk",
+   "q": "Teknoloji temel gelişim deneyimlerinin yerini nasıl alır?",
+   "alt": [
+    "temel gelişim deneyimleri",
+    "ekran oyunun yerini alıyor",
+    "yerine geçme etkisi",
+    "teknoloji neyin yerini alır"
+   ],
+   "kw": [
+    "yerini alma",
+    "deneyim",
+    "yerine geçme"
+   ],
+   "a": "Sunuma göre teknoloji çocuklarla ve onların yanındayken gerektiği gibi kullanılmazsa çocukların **ilişkileri, dille karşılaşmaları, uykuları, oyunları ve fiziksel hareketleri** zarar görebilir.\n\nUnutmayın: Yetişkinler olarak bizim teknolojiyi nasıl kullandığımız, çocuklarımızın onunla ne yaptığı kadar önemlidir. 0-2 yaş bölümünde de cihazların bir **“yerine geçme etkisi”** olduğu, bu yüzden ekran zamanının ilk iki yılda en az seviyede tutulması gerektiği vurgulanır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r3",
+   "cat": "risk",
+   "q": "Çocuklar internette hangi zararlı içeriklerle karşılaşabilir?",
+   "alt": [
+    "zararlı içerik",
+    "pornografi",
+    "şiddet içerik",
+    "uygunsuz içerik",
+    "korkutucu içerik",
+    "internet güvenliği riskleri",
+    "çocuğum uygunsuz içerik görürse"
+   ],
+   "kw": [
+    "zararlı",
+    "içerik",
+    "pornografi",
+    "şiddet",
+    "uygunsuz",
+    "korkutucu",
+    "beden"
+   ],
+   "a": "Sunuma göre çocuklar; zamansızlığımız ya da internette tam olarak ne yaptıklarını ve riskleri anlayamamamız nedeniyle, yetişkinlerce yeterince gözlenmeyen dijital ortamlarda vakit geçirebilir. Bu ortamlarda **pornografiye, şiddet görüntülerine, korkutucu içeriğe ya da sağlıksız beden görüntülerine** maruz kalmak gelişimlerini olumsuz etkileyebilir.\n\nNe yapmalı?\n- Tüm cihazlarda ebeveyn denetimi kurun (ama tek başına yeterli olmadığını unutmayın).\n- Cihazları evin ortak alanlarında kullandırın.\n- 8-12 yaşta düzenli sohbet edin ve çocuğun internetteki yaşamına aktif olarak katılın.\n- Okul öncesi çocukların yanında korkutucu içerik ve günlük haberlerden uzak durun.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r4",
+   "cat": "risk",
+   "q": "Ekranın çocuk sağlığına etkileri nelerdir?",
+   "alt": [
+    "sağlık riskleri",
+    "ekran göze zarar verir mi",
+    "ekran ve obezite",
+    "duruş bozukluğu",
+    "kablosuz ağ",
+    "işitme",
+    "göz sağlığı",
+    "kilo",
+    "ekran gözlerine zarar verir mi",
+    "gözleri bozulur mu",
+    "miyop",
+    "ekran göze zararlı mı"
+   ],
+   "kw": [
+    "sağlık",
+    "göz",
+    "görme",
+    "obezite",
+    "kilo",
+    "duruş",
+    "işitme",
+    "kas",
+    "iskelet",
+    "kablosuz"
+   ],
+   "a": "Sunuma göre teknolojinin çocuklar için pek çok fiziksel ve gelişimsel riski vardır. Henüz kesin bilimsel kanıt olmasa da aşırı ve uygunsuz ekran kullanımı:\n\n- **Kilo** (çocukluk obezitesine katkı),\n- **Uyku**,\n- **Görme / göz sağlığı**,\n- **İşitme**,\n- **Duruş** ve kas-iskelet sorunları (oyun konsolu başında oturmaktan kaynaklanan)\n\nüzerinde olası riskler barındırır. Ayrıca küçük çocukların sürekli kablosuz ağlara maruz kalmasıyla ilgili artan endişeler bulunmaktadır.\n\nÖneri: Çocuklara cihaz kullanırken sağlıklı **dinleme, görme ve duruş** alışkanlıkları öğretin; ses seviyesini sınırlayın ve **20-20-20 kuralını** uygulayın.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r5",
+   "cat": "risk",
+   "q": "Dijital demans nedir?",
+   "alt": [
+    "dijital demans",
+    "bellek kasları",
+    "unutkanlık teknoloji",
+    "hafıza zayıflığı"
+   ],
+   "kw": [
+    "demans",
+    "bellek",
+    "hafıza",
+    "unutkan"
+   ],
+   "a": "Sunumda yürütücü işlev becerileri anlatılırken, çocukların bellek ve dürtü kontrolü becerilerinin teknoloji kullanımıyla biçimlendiği ve artık pek çok çocuğun **dijital demanstan** muzdarip olduğu belirtilir. Kastedilen, **bellek kaslarının gelişmemesi**dir: her bilgiyi cihaza bırakmak, hatırlama becerisini zayıflatabilir.\n\nÖneri: “Organik aramalar” yaptırın — her zaman Google'a güvenmesinler, bazı şeyleri hafızalarında tutmaya çalışsınlar. Zihinde liste yapma, hikâye anlatma ve gerçek kitap okuma da işler belleği güçlendirir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r6",
+   "cat": "risk",
+   "q": "Teknolojinin zombi etkisi nedir, nasıl önlenir?",
+   "alt": [
+    "zombi etkisi",
+    "ekran başında donup kalmak",
+    "pasif izleme",
+    "aktif katılım"
+   ],
+   "kw": [
+    "zombi",
+    "pasif",
+    "aktif",
+    "katılım",
+    "yanıt"
+   ],
+   "a": "Sunuma göre çocuklar ekrandaki bilgiyi pasif biçimde tükettiğinde bir **“zombi etkisi”** oluşabilir. Bunu önlemenin yolu çocuğu **aktif olarak dahil etmektir:**\n\n- Bir televizyon programından sonra onlara sorular sorun.\n- Bir YouTube klibini izledikten sonra üç unsuru yazmalarını isteyin.\n\nÇocukların karşılaştıkları bilgiyi sadece anlaması değil **işlemesi** de gerekir; teknolojiyi kullandıktan sonra (ya da kullanırken) yanıt vermeleri onları aktif kılar.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "r7",
+   "cat": "risk",
+   "q": "Aynı anda birden fazla iş yapmak (multitasking) mümkün mü?",
+   "alt": [
+    "multitasking",
+    "çoklu görev",
+    "aynı anda birçok iş",
+    "ödev yaparken telefon",
+    "tek iş yapmayı öğretmek"
+   ],
+   "kw": [
+    "multitasking",
+    "çoklu",
+    "aynı anda",
+    "tek iş",
+    "dikkat"
+   ],
+   "a": "Sunuma göre hayır. 8-12 yaş grubu çocuklar — ne düşünürlerse düşünsünler — aynı anda birden fazla işi yapabilecek beceriye sahip değildir; **aslında kimse değildir.**\n\nÖneriler:\n- Çocuğunuza bir seferde birçok değil **tek iş** yapmayı öğretin.\n- Aynı anda birçok iş yapmanın **bir efsane** olduğunu en baştan anlatın.\n- **Dikkatlerinin etrafında bir kale kurmayı** öğretin (örneğin ödev yaparken bildirimleri kapatmak).",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f0",
+   "cat": "fayda",
+   "q": "Teknolojinin çocuklara faydaları nelerdir?",
+   "alt": [
+    "teknolojinin faydaları",
+    "teknolojinin yararları",
+    "teknoloji eğitimi nasıl destekler",
+    "teknolojinin olumlu yanları",
+    "teknoloji iyi midir",
+    "teknolojinin avantajları",
+    "teknoloji küçük çocukların eğitimini destekler mi",
+    "teknolojinin çocuklar üzerindeki olumlu etkileri nelerdir",
+    "teknolojinin olumlu etkileri",
+    "teknolojinin iyi yanları",
+    "teknolojinin çocuklara katkısı"
+   ],
+   "kw": [
+    "fayda",
+    "yarar",
+    "olumlu",
+    "destek",
+    "avantaj",
+    "eğitim"
+   ],
+   "a": "Sunuma göre teknoloji küçük çocukların eğitimini şu **9 yolla** destekleyebilir:\n\n1. **Görsel tercih ihtiyacına cevap verir**\n2. **Yeni gelişen becerileri dengeler** (ilave öğrenme ihtiyacı olanlara da faydalı)\n3. **Seçim yapmaya imkân tanır**\n4. **Düzenleme yapmak kolaydır**\n5. **Anında geri bildirim ve memnuniyet sağlar**\n6. **İnteraktif öğrenmeye olanak sağlar**\n7. **İçerik yaratma imkânları sağlar**\n8. **Bilgiye anında erişim sağlar**\n9. **Farklılaşmayı sağlar** (bireysel öğrenme ihtiyaçlarına uygun içerik)\n\nAma bu faydalar ancak teknoloji dikkatle seçilip gelişime uygun biçimde kullanıldığında ortaya çıkar.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f1",
+   "cat": "fayda",
+   "q": "Teknoloji görsel tercih ihtiyacına nasıl cevap verir?",
+   "alt": [
+    "görsel tercih",
+    "görsel korteks",
+    "görerek öğrenme",
+    "book creator",
+    "toontastic",
+    "görsel öğrenme"
+   ],
+   "kw": [
+    "görsel",
+    "korteks",
+    "resim",
+    "book creator",
+    "toontastic",
+    "estetik"
+   ],
+   "a": "Sunuma göre bugünün çocukları ağırlıklı olarak **görerek öğrenir** ve görüntülerle çevrili bir dünyada büyür.\n\n- İnsan beynindeki **görsel korteks, işitme korteksinden beş kat daha büyüktür**; yani görsel imajlara çekilecek şekilde donanımlıyız.\n- Teknoloji, çocukların görüntülemesine ve kendi görsel imajlarını yaratmasına imkân tanır.\n- Çocuklar estetik açıdan keskin bir göze sahiptir; örneğin okul öncesi çocuklar **Book Creator** ve **Toontastic** gibi uygulamalarla animasyon karakterli dijital hikâyeler oluşturabilir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f2",
+   "cat": "fayda",
+   "q": "Teknoloji yeni gelişen becerileri nasıl dengeler ve seçim yapmaya nasıl imkân tanır?",
+   "alt": [
+    "yeni gelişen beceriler",
+    "ilave öğrenme ihtiyacı",
+    "özel eğitim teknoloji",
+    "seçim yapma",
+    "seçme özgürlüğü"
+   ],
+   "kw": [
+    "yeni gelişen",
+    "beceri",
+    "ilave",
+    "özel eğitim",
+    "seçim",
+    "tercih"
+   ],
+   "a": "Sunuma göre:\n\n- **Yeni gelişen becerileri dengeler:** Teknoloji küçük çocukların yeni gelişen becerilerini desteklemede harika bir araç olabilir; **ilave öğrenme ihtiyacı olan çocuklara** da fayda sağlar. Örneğin çocuklar kendi sesleriyle anlattıkları dijital hikâyeler yaratabilir.\n- **Seçim yapmaya imkân tanır:** İzlenecek klibi seçmek, oyunda karar vermek ya da uygulamada doğru yanıtı seçmek… Çocuklar tercih yapmaya bayılır. Özellikle hayatları büyük ölçüde onlar adına planlanan çocuklar için bu seçme özgürlüğü cazip bir faktördür.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f3",
+   "cat": "fayda",
+   "q": "Anında geri bildirim ve kolay düzenleme çocuğa nasıl fayda sağlar?",
+   "alt": [
+    "anında geri bildirim",
+    "geribildirim",
+    "düzenleme kolaylığı",
+    "6x9",
+    "hata düzeltme",
+    "anlık geri bildirim"
+   ],
+   "kw": [
+    "geri bildirim",
+    "geribildirim",
+    "düzenleme",
+    "hata",
+    "memnuniyet",
+    "sil"
+   ],
+   "a": "Sunuma göre:\n\n- **Düzenleme yapmak kolaydır:** Sil tuşuna basıp yeniden yazmak, silgiyle silmekten kolaydır; bu yüzden çocukların dijital işlerini gözden geçirip düzeltmesi daha olasıdır.\n- **Anında geri bildirim sağlar:** Çocuklar doğru ya da yanlış yaptıklarını hemen bilmek ister. Örneğin bir uygulama **6x9'un 56 etmediğini** söylediğinde çocuk hatasını hemen düzeltir ve tekrar tekrar aynı hatayı yapmaz.\n\nBu, özellikle matematik kuralları, fonetik ve imla gibi olgusal içerikleri daha hızlı ve doğru öğrenmeyi sağlar.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f4",
+   "cat": "fayda",
+   "q": "İnteraktif öğrenme nedir, örnek verir misin?",
+   "alt": [
+    "interaktif öğrenme",
+    "motion math",
+    "hungry guppy",
+    "etkileşimli öğrenme",
+    "eğitici uygulama örneği"
+   ],
+   "kw": [
+    "interaktif",
+    "etkileşim",
+    "motion math",
+    "guppy",
+    "balık"
+   ],
+   "a": "Sunuma göre çocuklar uygulamalar, internet siteleri ve bilgisayar oyunları gibi interaktif araçlarla **fikirlerini sınayabilir, tahmin yürütebilir ve varsayımlarını test edebilir.**\n\nÖrnek: **Motion Math: Hungry Guppy** uygulamasında çocuk bir balığı sayı baloncuklarıyla besler. Toplamı balığın sırtındaki sayıyı verecek doğru sayıları seçerse balık baloncuğu yutar ve büyür; yanlışsa balık baloncukları geri tükürür. Bu, defterdeki matematik alıştırmalarından çok farklı, son derece etkileşimli bir deneyimdir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f5",
+   "cat": "fayda",
+   "q": "Teknoloji çocuklara içerik yaratma imkânı nasıl sağlar?",
+   "alt": [
+    "içerik yaratma",
+    "içerik üretme",
+    "tüketmek yerine üretmek",
+    "aurasma",
+    "lunch rush",
+    "dijital kitap yapmak"
+   ],
+   "kw": [
+    "içerik",
+    "yaratma",
+    "üretme",
+    "aurasma",
+    "fetch",
+    "lunch rush",
+    "animasyon"
+   ],
+   "a": "Sunuma göre teknoloji çocuklara, eskiden televizyon ve DVD'lerde olduğu gibi yalnızca **tüketmek yerine içerik üretmek** için güçlü araçlar sunar.\n\nKristy Goodwin araştırmasında:\n- Okul öncesi çocukların video kaydedip düzenleyip paylaştığını,\n- Anaokulu öğrencilerinin animasyon, müzik ve anlatımla kendi dijital kitaplarını yarattığını,\n- İlkokul çocuklarının **Aurasma** ve **FETCH! Lunch Rush** gibi uygulamalarla kendi animasyonlarını ve artırılmış gerçeklik yapımlarını hazırladığını\n\ngözlemlemiştir. Uygulama seçerken tüketim uygulamalarına ek olarak **üretmeye teşvik eden** uygulamaları tercih edin.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "f6",
+   "cat": "fayda",
+   "q": "Bilgiye anında erişim ve farklılaşma ne demek?",
+   "alt": [
+    "bilgiye erişim",
+    "farklılaşma",
+    "kişiselleştirilmiş öğrenme",
+    "bireysel öğrenme"
+   ],
+   "kw": [
+    "erişim",
+    "farklılaşma",
+    "bireysel",
+    "kişisel"
+   ],
+   "a": "Sunuma göre:\n\n- **Bilgiye anında erişim sağlar:** Çocuklar bilgiyi çabucak arayıp saniyeler içinde öğrenebilir.\n- **Farklılaşmayı sağlar:** Çocukların kendine özgü öğrenme ihtiyaçlarına ve tercihlerine uygun uygulamalar, siteler, oyunlar, videolar ve animasyonlar bulunabilir. İlave öğrenme ihtiyacı olan çocuklar konuları tekrar gözden geçirip öğrendiklerini (genellikle eğlenceli biçimde) pekiştirebilir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y0",
+   "rel": [
+    "y1",
+    "y3",
+    "y7b"
+   ],
+   "cat": "yapitasi",
+   "q": "Çocuk gelişiminin yedi yapıtaşı nelerdir?",
+   "alt": [
+    "yedi yapıtaşı",
+    "7 yapıtaşı",
+    "yapı taşları",
+    "temel deneyimler",
+    "gelişim yapıtaşları",
+    "yapıtaşı nedir",
+    "gelişim ihtiyaçları"
+   ],
+   "kw": [
+    "yapıtaşı",
+    "yapı taşı",
+    "yedi",
+    "7",
+    "temel deneyim"
+   ],
+   "a": "Sunumda çocukların gelişmek için ihtiyaç duyduğu basit ve değişmeyen gelişim ihtiyaçlarına **yapıtaşı** denir. Yedi yapıtaşı şunlardır:\n\n1. **Bağlar ve İlişkiler**\n2. **Dil**\n3. **Uyku**\n4. **Oyun**\n5. **Fiziksel Hareket**\n6. **Beslenme**\n7. **Yürütücü İşlev Becerileri**\n\nAmaç, teknolojinin bu yapıtaşlarına **köstek değil destek** olmasını sağlamaktır. Çocuğunuz için sağlıklı ekran süresine karar verirken şunu sorun: Bu yedi alan için her gün yeterli fırsatı var mı?",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y1",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 1: Bağlar ve ilişkiler neden önemlidir?",
+   "alt": [
+    "bağlar ve ilişkiler",
+    "bağlanma",
+    "güvenli bağlanma",
+    "ilişki yapıtaşı",
+    "teknoloji ebeveyn çocuk ilişkisini etkiler mi",
+    "güvende hissetmek"
+   ],
+   "kw": [
+    "bağ",
+    "ilişki",
+    "bağlanma",
+    "güven",
+    "stres",
+    "sevgi"
+   ],
+   "a": "Sunuma göre sağlıklı gelişim için bebeklerin ve küçük çocukların onlara bakan kişilerle **güçlü bağlar** kurması gerekir.\n\n- Sıcak, öngörülebilir ve sevgi dolu ilişkiler çocukların güvende hissetmesini sağlar; **güvende hissettiklerinde öğrenebilirler.**\n- Kendini güvensiz hisseden ya da kronik stres yaşayan çocuk, zihinsel yeterliliği ne olursa olsun öğrenemez; çünkü bilişsel kaynakları öğrenmeye değil temel ihtiyaçlarına yönelir.\n- Teknoloji, nasıl kullanıldığına bağlı olarak ebeveyn-çocuk ilişkisine ve sosyal becerilere yardımcı da olabilir, engel de.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y1b",
+   "cat": "yapitasi",
+   "q": "Bebeği beslerken telefon kullanmak zararlı mı? Yüz haritası nedir?",
+   "alt": [
+    "yüz haritası",
+    "emzirirken telefon",
+    "beslerken telefon",
+    "bebek beslerken televizyon",
+    "göz teması",
+    "bebeğe bakarken telefon",
+    "mama verirken tablet"
+   ],
+   "kw": [
+    "yüz haritası",
+    "beslenme",
+    "emzirme",
+    "göz teması",
+    "bebek",
+    "besleme"
+   ],
+   "ages": [
+    "0-2"
+   ],
+   "a": "Sunuma göre yeni doğan bebekler uyanık oldukları zamanın büyük kısmını insanların yüzlerine bakarak geçirir; buna **yüz haritası çıkarmak** denir ve gelişimin kritik bir parçasıdır.\n\n- Uyanık kalma süreleri kısa olduğu için **beslenme saati**, yüz haritası için çok önemli bir fırsattır.\n- Beslerken sürekli telefona, tablete ya da televizyona bakarsak bebek ihtiyaç duyduğu **doğrudan göz temasını** yakalayamaz.\n- California Üniversitesi araştırmacıları, kesintili/karmaşık anne bakımının beyin gelişimini sekteye uğratabileceğini ve ileride duygusal sorunların olasılığını artırabileceğini bulmuştur.\n\nBu, “telefonu hiç kullanmayın” demek değildir; sadece **beslerken sürekli telefonda gezinmediğinizden emin olun.** Bebekler sizinle yüz yüze olmak ister.",
+   "src": "sunum"
+  },
+  {
+   "id": "y2",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 2: Teknoloji dil gelişimini nasıl etkiler?",
+   "alt": [
+    "dil gelişimi",
+    "konuşma gecikmesi",
+    "ekran konuşmayı geciktirir mi",
+    "bebek videoları",
+    "dil yapıtaşı",
+    "çocuğum geç konuşuyor ekran"
+   ],
+   "kw": [
+    "dil",
+    "konuşma",
+    "kelime",
+    "bebek videosu",
+    "iletişim"
+   ],
+   "a": "Sunuma göre bebeklerin dili işitip kullanabilmek için bol fırsata ihtiyacı vardır. **Dil, kelimenin tam anlamıyla beyni inşa eder.**\n\n- 2012'de yayımlanan bir araştırma, bebeklerin yetişkinlerle karşılıklı etkileşime (bol konuşma ve göz teması) dayalı iletişiminin, nesnelere bakarken aktif olmayan beyin bölgelerini canlandırdığını göstermiştir.\n- Teknoloji bu yapıtaşını köstekleyebilir: **arka planda açık televizyon** dil gelişimini olumsuz etkileyebilir; **bebek videoları**, pazarlama iddialarının aksine dil becerilerini olumsuz etkileyebilir.\n- Ama doğru kullanılırsa destekler: **birlikte izlemek** ve izlenenler hakkında konuşmak dil becerilerine fayda sağlar.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y2b",
+   "cat": "yapitasi",
+   "q": "Arka planda açık televizyonun zararları nelerdir?",
+   "alt": [
+    "arka planda televizyon",
+    "televizyon açık kalıyor",
+    "arka plan tv",
+    "evde sürekli tv açık",
+    "pasif içicilik televizyon",
+    "6 bin kelime",
+    "500 kelime"
+   ],
+   "kw": [
+    "arka plan",
+    "televizyon",
+    "tv",
+    "açık",
+    "kelime",
+    "pasif"
+   ],
+   "a": "Sunuma göre **arka planda açık televizyon**, çocuk başka şeylerle meşgulken odada televizyonun açık olmasıdır. Ortamdaki sigara dumanının pasif içiciliğe yol açması gibi, çocukların özellikle **dil becerilerini** olumsuz etkileyebilir:\n\n- Griffin Longley'e göre günde iki saat ekranın açık olduğu evlerde ev halkı birbiriyle günde **6.000 kelime** konuşurken, televizyonun sürekli açık olduğu evlerde bu sayı **500 kelimeye** düşer.\n- Oyun sırasında dikkat dağılır; çocuk oyuncaktan oyuncağa geçer, odaklanma zayıflar.\n- Çocuğun etrafındaki sohbetlere katılması ve yeni kelimeler öğrenmesi zorlaşır.\n- Ebeveynin çocukla etkileşimi azalır (Child Development, 2009).\n\nÖneri: **Kimse izlemiyorsa televizyonu kapatın.**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y3",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 3: Uyku neden önemlidir ve teknoloji uykuyu nasıl etkiler?",
+   "alt": [
+    "uyku yapıtaşı",
+    "teknoloji uykuyu nasıl etkiler",
+    "ekran ve uyku",
+    "uyku neden önemli",
+    "uykusuzluk ekran"
+   ],
+   "kw": [
+    "uyku",
+    "bellek",
+    "yatak",
+    "gece"
+   ],
+   "a": "Sunuma göre uyku çocukların **duygusal, fiziksel ve zihinsel gelişimi** için hayati önemdedir.\n\n- Uyku sırasında **bellek pekiştirilir**; bu, bilişsel gelişim için elzemdir.\n- Yetersiz ve kötü kaliteli uyku; bozuk davranış, eksik konsantrasyon, zayıf dürtü kontrolü ve zayıflamış bağışıklık anlamına gelebilir.\n- **Uyku saatinden önce ve yatak odasında** dijital cihaz kullanımı uyku alışkanlıklarını ciddi biçimde olumsuz etkileyebilir.\n\nÖneri: Uykudan önceki **90 dakika** ekrandan kaçının ve yatak odalarını teknolojisiz tutun.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y4",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 4: Oyun neden önemlidir, ekran oyunun yerini alabilir mi?",
+   "alt": [
+    "oyun yapıtaşı",
+    "oyunun önemi",
+    "dijital oyuncak",
+    "gerçek oyun",
+    "tablet oyun yerine geçer mi",
+    "kum su blok"
+   ],
+   "kw": [
+    "oyun",
+    "oyuncak",
+    "blok",
+    "kum",
+    "su",
+    "yaratıcılık"
+   ],
+   "a": "Sunuma göre bebekler ve küçük çocuklar gelişimleri için önemli pek çok beceriyi **oyun aracılığıyla** geliştirir. Oyun; yaratıcılığı, fiziksel gelişimi ve duygusal melekeleri artırır, bilişsel beceriler ve iletişimle de olumlu ilişkilidir.\n\n- Çocukların **blok, kum ve su** gibi gerçek malzemelerle deney yapma fırsatına ihtiyacı vardır.\n- Grafikleri ne kadar gelişmiş olursa olsun **hiçbir ekran deneyimi elle dokunulan gerçek deneyimlerin yerini alamaz.**\n- Ne yazık ki dijital oyuncaklar geleneksel oyunun yerini alıyor; ancak dikkatle seçilen teknoloji doğru biçimde kullanıldığında oyunu destekleyip zenginleştirebilir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y5",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 5: Fiziksel hareket neden önemlidir? Vestibüler sistem nedir?",
+   "alt": [
+    "fiziksel hareket",
+    "hareket yapıtaşı",
+    "vestibüler sistem",
+    "denge",
+    "emekleme",
+    "çocuğum yerinde duramıyor",
+    "sınıfta oturamıyor"
+   ],
+   "kw": [
+    "fiziksel",
+    "hareket",
+    "vestibüler",
+    "denge",
+    "emekleme",
+    "motor"
+   ],
+   "a": "Sunuma göre fiziksel hareket, çocuğun **zihinsel gelişimi ve genel sağlığı** için çok önemlidir.\n\n- Beyin aşağıdan yukarı gelişir (önce duyusal ve motor bölgeler). Bir inşaat ustasının çatıdan önce temele ihtiyacı olması gibi, üst düzey düşünme becerileri için önce **temel fiziksel becerilerde** ustalaşmak gerekir.\n- Emekleme, sallanma gibi fiziksel dönüm noktaları atlanırsa bir **çağlayan etkisi** yaşanabilir.\n- Sallanarak, yuvarlanarak, badi badi yürüyerek yeterince zaman geçirmeyen çocukların **vestibüler (denge) sistemi** az gelişebilir; bu çocukların sınıfta oturup dikkatini öğretmene vermesi neredeyse imkânsızdır.\n- Aşırı ekran zamanı obeziteye, göz sorunlarına ve duruş bozukluklarına katkı yapabilir.\n\nÇocukların hâlâ ağaçlara tırmanmaya, bisiklete binmeye, tepelerden yuvarlanmaya ihtiyacı var; teknoloji bunların yerini almamalı.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y6",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 6: Teknoloji beslenmeyi nasıl etkiler?",
+   "alt": [
+    "beslenme",
+    "reklamlar ve yemek",
+    "ekran başında atıştırma",
+    "teknoloji beslenmeyi etkiler mi",
+    "gıda reklamları"
+   ],
+   "kw": [
+    "beslenme",
+    "yemek",
+    "reklam",
+    "atıştırma",
+    "gıda",
+    "yağ asidi",
+    "tya"
+   ],
+   "a": "Sunuma göre kaliteli beslenme gelişim için hayati önemdedir (özellikle beyin gelişimini destekleyen temel yağ asitlerinden zengin gıdalar).\n\nTeknoloji ebeveynlerin sağlıklı tariflere ulaşmasına yardımcı olabilir ama beslenmeye zarar da verebilir:\n- Çocuklara yönelik medyadaki **gıda reklamları** yemek tercihlerini güçlü biçimde etkiler.\n- Çocuklar ekran başındayken **sağlıksız atıştırma** eğilimindedir.\n- Yemek sırasında ekran kullanımı yeme alışkanlıklarını ve tat tercihlerini etkiler.\n\nÖneriler:\n- TYA'ları (temel yağ asitleri) tüketin.\n- Film izlerken sağlıklı atıştırmalıklar sunun.\n- Çocuklara reklamları fark etmeyi öğretin.\n- **Yemekleri medya eşliğinde yemeyin.**\n- Sağlıklı yeme alışkanlıklarını konuşun.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y6b",
+   "rel": [
+    "y1b",
+    "y6",
+    "y2b"
+   ],
+   "cat": "yapitasi",
+   "q": "Bebeğe / çocuğa yemek yedirirken telefon ve televizyon kullanmak doğru mu?",
+   "alt": [
+    "bebeğe yemek yedirirken telefon ve tv kullanmak doğru mu",
+    "yemek yedirirken telefon",
+    "yemek yedirirken televizyon",
+    "yemek yedirirken tv açmak",
+    "çizgi film açınca yemek yiyor",
+    "telefon olmadan yemek yemiyor",
+    "tablet olmadan yemek yemiyor",
+    "yemekte çizgi film izletmek",
+    "mama yedirirken telefon",
+    "yemek yerken televizyon izlemek",
+    "yemek saatinde ekran",
+    "yemek masasında telefon",
+    "ekran karşısında yemek yemek",
+    "yemekte tablet",
+    "yemek yerken ekran",
+    "yemek yerken tablet izliyor"
+   ],
+   "kw": [
+    "yemek",
+    "yedirmek",
+    "yedirirken",
+    "mama",
+    "telefon",
+    "televizyon",
+    "tv",
+    "çizgi film",
+    "ekran",
+    "yemek saati"
+   ],
+   "a": "**Hayır, önerilmez.** Sunuma göre yemek zamanındaki ekran kullanımı çocuğun yeme alışkanlıklarını ve tat tercihlerini olumsuz etkiler; ekran başındaki çocuk ne yediğine odaklanamaz ve sağlıksız atıştırmaya yönelir. Bu yüzden sunum **“Yemeklerinizi medya eşliğinde yemeyin”** der ve yemek yenen yerleri **teknolojisiz alan** olarak korumayı önerir; böylece aile sohbeti korunur, çocuk da tat almaya ve yemeye odaklanır.\n\nBebeklerde konu daha da önemlidir: Beslenme saati, bebeğin anne-babasının yüzüne bakarak **göz teması** kurduğu ve beyninin ihtiyaç duyduğu **“yüz haritasını”** çıkardığı değerli bir zamandır. Bu sırada telefona bakmak ya da televizyonu açık tutmak bu fırsatı kaçırır; arka planda açık televizyon ayrıca dil gelişimini ve sizinle etkileşimini azaltır.\n\nKısacası yemek saatinde telefonu kenara koyun, televizyonu kapatın ve bu zamanı bebeğinizle konuşarak, göz göze geçirin.",
+   "src": "sunum",
+   "srcNote": "Beslenme, yüz haritası, arka planda televizyon ve teknolojisiz alanlar bölümlerinden derlenmiştir.",
+   "ages": []
+  },
+  {
+   "id": "y7",
+   "cat": "yapitasi",
+   "q": "Yapıtaşı 7: Yürütücü işlev becerileri nedir?",
+   "alt": [
+    "yürütücü işlev",
+    "yürütücü işlevler",
+    "executive function",
+    "işler bellek",
+    "dürtü kontrolü",
+    "kısıtlayıcı kontrol",
+    "zihinsel esneklik",
+    "dikkat becerisi"
+   ],
+   "kw": [
+    "yürütücü",
+    "işlev",
+    "işler bellek",
+    "dürtü",
+    "dikkat",
+    "esneklik",
+    "kısıtlayıcı"
+   ],
+   "a": "Sunuma göre **yürütücü işlev becerileri**, çocukların etkin biçimde öğrenebilmesi için gereken kapsamlı yetenek ve davranışlardır ve yedinci (son) temel yapıtaşıdır.\n\n- Beynin en son gelişen kısmı olan **prefrontal kortekste** (beynin CEO'su) gelişir.\n- **Dikkat, işler bellek, kısıtlayıcı kontrol (dürtü kontrolü) ve zihinsel esneklik** gibi üst düzey düşünme becerileridir.\n- Teknoloji bu becerileri hem olumlu hem olumsuz etkiler; pek çok çocuk **dijital demans** (bellek kaslarının gelişmemesi) yaşar.\n- Sürekli parlayıp titreşen cihazlarla yaşarken çocukların **dikkatlerinin efendisi** olması zordur.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "y7b",
+   "cat": "yapitasi",
+   "q": "İşler (işleyen) bellek becerileri nasıl geliştirilir?",
+   "alt": [
+    "işleyen bellek nasıl geliştirilir",
+    "hafıza nasıl güçlenir",
+    "dikkat nasıl artırılır",
+    "bellek geliştirme ipuçları",
+    "yürütücü işlevleri geliştirmek",
+    "odaklanma becerisi"
+   ],
+   "kw": [
+    "işleyen bellek",
+    "işler bellek",
+    "bellek",
+    "hafıza",
+    "geliştirmek",
+    "ipucu",
+    "yapboz",
+    "liste"
+   ],
+   "a": "Sunumda işleyen bellek becerilerini geliştirmek için şu pratik ipuçları önerilir:\n\n- **Bilgiye karşılık vermeye** teşvik edin (izledikten sonra soru sorun, 3 unsur yazdırın).\n- **Müzik, şarkı ve dans** — eğlenceli şarkılar ve tekerlemeler öğretin.\n- **Yapboz** oynayın; büyük çocuklar için strateji ve mantık oyunları.\n- **Kurallı oyunlar** (masa, kart, fiziksel oyunlar) — kurala uymak dürtü kontrolü ister.\n- **Hikâye anlatın** (sesli kitaplar da iyi bir dijital kaynaktır).\n- **Gerçek kitaplar** okuyun.\n- **Plansız, açık havada oyun** — en doğal öğrenme biçimi.\n- **Zihinde liste yapma** — markette aklındaki 5 şeyi aldırın, zamanla artırın.\n- **Organik aramalar** — her şeyi Google'a sormasınlar.\n- **Fiziksel aktivite**, **yeni bir dil ya da enstrüman** öğrenmek.\n- **Farkındalık / meditasyon** — anı ekran aracılığıyla değil ilk elden yaşamak için.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "e0",
+   "rel": [
+    "k02",
+    "k25",
+    "e4"
+   ],
+   "cat": "ekran",
+   "q": "Yaşlara göre ekran süresi önerileri nelerdir?",
+   "alt": [
+    "ekran süresi ne kadar olmalı",
+    "çocuk günde kaç saat ekran",
+    "ekran süresi önerileri",
+    "ekran sınırı",
+    "ne kadar tablet",
+    "kaç saat telefon",
+    "ekran zamanı",
+    "televizyon ne kadar izlemeli",
+    "ekran süresi konusunda ebeveynlere öneriler",
+    "ekran süresi ne olmalı",
+    "ekran süresi nasıl olmalı",
+    "günlük ekran süresi"
+   ],
+   "kw": [
+    "ekran süresi",
+    "ekran zamanı",
+    "saat",
+    "dakika",
+    "sınır",
+    "süre",
+    "ne kadar"
+   ],
+   "a": "Sunumdaki “Fiziksel aktivite ve ekran zamanı önerileri” tablolarına göre:\n\n- **0-2 yaş:** Ekran başında zaman geçirmek **hiç önerilmez.** (Gerçekten kullanmak isterseniz günde en fazla **10-15 dakika**, birlikte.)\n- **2-5 yaş:** Günde **1 saatten fazla** ekran önerilmez.\n- **5-12 yaş:** Eğlence amaçlı ekran günde **2 saatten fazla** olmamalı.\n- **0-5 yaş:** Tek seferde **1 saatten uzun** süre kısıtlı ya da hareketsiz kalmamalı (uyku hariç).\n\nAma sunum yalnızca süreye odaklanmamayı da vurgular: **ne izlediği / ne yaptığı** ve yedi yapıtaşı için günlük fırsatlarının olup olmadığı da en az süre kadar önemlidir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "e1",
+   "cat": "ekran",
+   "q": "0-1 yaş (bebekler) için fiziksel aktivite ve ekran önerileri nelerdir?",
+   "alt": [
+    "bebekler için ekran",
+    "0-1 yaş",
+    "bebek ekran",
+    "bebeğim televizyon izleyebilir mi",
+    "bebek tablet",
+    "yeni doğan ekran",
+    "bebek fiziksel aktivite"
+   ],
+   "kw": [
+    "bebek",
+    "0-1",
+    "yerde oyun",
+    "banyo",
+    "yuvarlanma",
+    "uzanma"
+   ],
+   "ages": [
+    "0-2"
+   ],
+   "a": "Sunuma göre **0-1 yaş (bebekler)** için:\n\n**Fiziksel aktivite:** Bu yaş için **yerde oynanan oyunlar** önerilir. Uyanık geçirilen saatler çok değiştiği için kesin süre belirlemek zordur.\n\nÖnerilen aktiviteler:\n- Uzanmaya, yuvarlanmaya ve keşfetmeye teşvik eden oyuncaklar verin.\n- Hareketi teşvik etmek için müzik çalın.\n- Banyoda fiziksel aktiviteye yönlendirin.\n\n**Oturarak yapılan faaliyetler:**\n- 0-2 yaş için ekran başında zaman geçirmek **hiç önerilmez.**\n- Tek seferde **1 saatten uzun** kısıtlı ya da hareketsiz kalmamalı (uyku hariç).",
+   "src": "sunum"
+  },
+  {
+   "id": "e2",
+   "cat": "ekran",
+   "q": "1-5 yaş (küçük ve okul öncesi çocuklar) için öneriler nelerdir?",
+   "alt": [
+    "1-5 yaş",
+    "okul öncesi ekran",
+    "küçük çocuk ekran",
+    "3 yaş ekran",
+    "4 yaş ekran",
+    "2 yaş ekran süresi",
+    "okul öncesi fiziksel aktivite",
+    "günde üç saat fiziksel aktivite"
+   ],
+   "kw": [
+    "1-5",
+    "okul öncesi",
+    "üç saat",
+    "top",
+    "balon",
+    "koşma",
+    "zıplama"
+   ],
+   "ages": [
+    "2-5"
+   ],
+   "a": "Sunuma göre **1-5 yaş (küçük ve okul öncesi çocuklar)** için:\n\n**Fiziksel aktivite:** Günde **3 saat** fiziksel aktivite (hafif, orta ve güçlü) bütün güne yayılmalı.\n\nÖnerilen aktiviteler: top ve balon oyunu, hareket oyunları, koşma, yürüme, sekme, yuvarlanma, tırmanma, emekleme, zıplama.\n\n**Oturarak yapılan faaliyetler:**\n- 0-2 yaş için ekran **hiç önerilmez.**\n- 2-5 yaş için günde **1 saatten fazla** ekran önerilmez.\n- 0-5 yaş çocuklar tek seferde **1 saatten uzun** kısıtlı ya da hareketsiz kalmamalı (uyku hariç).",
+   "src": "sunum"
+  },
+  {
+   "id": "e3",
+   "cat": "ekran",
+   "q": "5-12 yaş için fiziksel aktivite ve ekran önerileri nelerdir?",
+   "alt": [
+    "5-12 yaş",
+    "okul çağı ekran süresi",
+    "ilkokul ekran",
+    "7 yaş ekran",
+    "10 yaş ekran",
+    "günde iki saat",
+    "okul çağı çocuk kaç saat"
+   ],
+   "kw": [
+    "5-12",
+    "iki saat",
+    "okul çağı",
+    "bisiklet",
+    "aerobik",
+    "pasif"
+   ],
+   "ages": [
+    "5-8",
+    "8-12"
+   ],
+   "a": "Sunuma göre **5-12 yaş** için:\n\n**Fiziksel aktivite:** Her gün **en az 1 saat** orta-güçlü yoğunlukta fiziksel aktivite. Daha fazlasının ek faydaları vardır.\n\nÖnerilen aktiviteler: koşma, tırmanma, sörf, bisiklet, engelli koşu gibi aerobik aktiviteler; oyun alanlarına, parklara, plaj/göllere gitmek; bahçıvanlık, oyunlar ve planlı dersler (tenis, futbol, savaş sanatları, basketbol).\n\n**Oturarak yapılan faaliyetler:**\n- Ekran başında günde **2 saatten fazla** geçirilmemeli (eğlence amaçlı).\n- Hareketsiz zamanı azaltmak için uzun pasif süreleri bu aktivitelerden biriyle **kesintiye uğratın.**",
+   "src": "sunum"
+  },
+  {
+   "id": "e6",
+   "rel": [
+    "e1",
+    "e2",
+    "e3"
+   ],
+   "cat": "ekran",
+   "q": "Daha az oturup daha çok oynamaları için yaşa göre hangi aktiviteler önerilir?",
+   "alt": [
+    "daha çok oynamak için ne gibi aktiviteler yapmalıyız",
+    "hangi aktiviteler yapılmalı",
+    "önerilen aktiviteler nelerdir",
+    "fiziksel aktivite önerileri",
+    "çocuk ne kadar hareket etmeli",
+    "hareket için hangi oyunlar",
+    "çocuklar için önerilen aktiviteler",
+    "daha az oturun daha çok oynayın",
+    "çocuğumu nasıl daha hareketli yaparım",
+    "aktivite önerileri yaşa göre"
+   ],
+   "kw": [
+    "aktivite",
+    "fiziksel aktivite",
+    "hareket",
+    "oynamak",
+    "etkinlik",
+    "spor"
+   ],
+   "a": "Sunumdaki **fiziksel aktivite ve ekran zamanı** tablolarına göre yaşa uygun aktiviteler şöyledir:\n\n- **0-1 yaş (bebekler):** Gün içinde **yerde oynanan oyunlar**. Uzanmaya, yuvarlanmaya ve keşfetmeye teşvik eden oyuncaklar verin; hareketi teşvik etmek için müzik çalın; banyoda hareket etmesine fırsat tanıyın.\n- **1-5 yaş:** Güne yayılmış **günde 3 saat** hafif, orta ve güçlü aktivite. Top ve balon oyunları, hareket oyunları, koşma, yürüme, sekme, yuvarlanma, tırmanma, emekleme ve zıplama.\n- **5-12 yaş:** Her gün **en az 1 saat** orta-güçlü aktivite. Koşma, tırmanma, bisiklet, engelli koşu; park, oyun alanı, plaj ve göl gezileri; bahçıvanlık; tenis, futbol, basketbol, savaş sanatları gibi dersler.\n\nOrtak ilke: **0-5 yaş çocuklar tek seferde 1 saatten uzun hareketsiz kalmamalı**, büyük çocuklarda ise uzun oturma süreleri bu aktivitelerden biriyle bölünmelidir. Ekran süresi buna göre sınırlanır (0-2 yaş hiç, 2-5 yaş en fazla 1 saat, 5-12 yaş en fazla 2 saat).",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "e7",
+   "rel": [
+    "e5",
+    "f5",
+    "k02"
+   ],
+   "cat": "ekran",
+   "q": "Teknolojiyi çocuğumla birlikte nerelerde, hangi durumlarda kullanabilirim?",
+   "alt": [
+    "peki nerelerde kullanalım",
+    "nerelerde kullanalım",
+    "teknolojiyi çocukla birlikte nerelerde kullanabiliriz",
+    "birlikte hangi durumlarda kullanmalıyız",
+    "mümkün olan yerlerde birlikte kullanın nerelerde",
+    "çocukla birlikte teknoloji kullanma örnekleri",
+    "birlikte ne yapabiliriz teknolojiyle",
+    "teknolojiyi birlikte kullanma fikirleri",
+    "hangi durumlarda birlikte kullanmalı"
+   ],
+   "kw": [
+    "nerelerde",
+    "nerede",
+    "hangi durumlarda",
+    "birlikte kullanmak",
+    "örnek",
+    "birlikte"
+   ],
+   "a": "Sunumdaki örneklere göre teknolojiyi çocuğunuzla birlikte şu durumlarda kullanabilirsiniz:\n\n- **Televizyon ve video izlerken:** Yanında oturup izlediği şey hakkında konuşun, sorular sorun; bir klipten sonra aklında kalan üç şeyi anlatmasını isteyin.\n- **Gerçek bir deneyimi tamamlarken:** Örneğin hayvanat bahçesinde birlikte fotoğraf çekip evde o hayvanların videosunu izlemek. Bu, özellikle 0-2 yaş için önerilen kullanımdır.\n- **İçerik üretirken:** Book Creator ya da Toontastic gibi uygulamalarla birlikte dijital hikâye veya kitap hazırlamak; bir kitap uygulamasına birlikte okuyup çocuğun sesini kaydetmek.\n- **Oyun oynarken:** Eğitici ve sosyalleşmeyi destekleyen oyunları mümkün olduğunca birlikte oynamak (özellikle 8-12 yaş).\n- **Okurken ve dinlerken:** E-kitap ve sesli kitapları birlikte okumak, dinlemek.\n- **Bilgi ararken:** Merak ettiği bir konuyu internette birlikte araştırmak; böylece internette ne yaptığını da görmüş olursunuz.\n- **Günlük hayatta:** Sağlıklı bir tarifi birlikte bulup sonra mutfakta birlikte hazırlamak.\n\nAmaç, ekranda öğrendiklerini **gerçek hayata aktarmasına** yardım etmek ve ekran zamanını gizli değil, **ortak ve keyifli** bir deneyime dönüştürmektir. Yemek masası, yatak odası ve uyku öncesi ise birlikte bile olsa teknolojisiz kalmalıdır.",
+   "src": "sunum",
+   "srcNote": "Örnekler sunumun birlikte izleme, faydalar, 0-2 yaş, 2-5 yaş, 8-12 yaş ve beslenme bölümlerinden derlenmiştir.",
+   "ages": []
+  },
+  {
+   "id": "e4",
+   "cat": "ekran",
+   "q": "Ekran süresinde sadece süreye mi odaklanmalıyım?",
+   "alt": [
+    "süre mi içerik mi",
+    "ne izlediği önemli mi",
+    "ekranın kalitesi",
+    "içerik mi süre mi önemli",
+    "süreye değil miktara"
+   ],
+   "kw": [
+    "içerik",
+    "kalite",
+    "süre",
+    "ne izlediği",
+    "odak"
+   ],
+   "a": "Hayır. Sunuma göre ekran zamanına sınır getirin ama **sadece ne kadar zaman geçirdiklerine odaklanmayın.** En önemlisi, ekranları kullanırken **ne izlediklerini, ne yaptıklarını, ne oynadıklarını** göz önünde bulundurmaktır.\n\nAyrıca sağlıklı süreye karar verirken yedi yapıtaşına bakın: Çocuğun ilişkiler, dil, uyku, oyun, hareket, beslenme ve yürütücü işlev becerileri için **her gün yeterli fırsatı** var mı? Varsa ekran kullanımı dengede demektir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "e5",
+   "cat": "ekran",
+   "q": "Birlikte izlemenin (co-viewing) faydası nedir?",
+   "alt": [
+    "birlikte izlemek",
+    "birlikte izleme",
+    "co viewing",
+    "çocukla beraber izlemek",
+    "beraber kullanmak",
+    "teknolojiyi birlikte kullanmak"
+   ],
+   "kw": [
+    "birlikte",
+    "beraber",
+    "izleme",
+    "co-viewing",
+    "ortak"
+   ],
+   "a": "Sunuma göre **birlikte izlemenin çocuklar için faydalı olduğuna dair bol kanıt** vardır.\n\n- Mümkün olan yerlerde teknolojiyi çocuğunuzla birlikte kullanın.\n- Televizyon izlerken izledikleri hakkında konuşun; ekranda gördüklerini **gerçek hayatla ve kendi deneyimleriyle ilişkilendirmelerine** yardım edin.\n- Küçükler bir yetişkinle birlikte izlediklerinde **daha iyi öğrenir.**\n- Birlikte izlemek dil becerilerine de katkı sağlar ve çocuğa ekran zamanının gizli bir şey değil, **ortak ve keyifli bir deneyim** olduğunu öğretir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "u1",
+   "cat": "uyku",
+   "q": "Yaşa göre çocuklar kaç saat uyumalı?",
+   "alt": [
+    "kaç saat uyumalı",
+    "uyku süresi",
+    "gereken uyku süresi",
+    "çocuk kaç saat uyur",
+    "bebek kaç saat uyumalı",
+    "ergen kaç saat uyumalı",
+    "uyku tablosu",
+    "uyku saatleri",
+    "uyku saatleri ne olmalı"
+   ],
+   "kw": [
+    "uyku",
+    "saat",
+    "süre",
+    "uyumak",
+    "tablo"
+   ],
+   "a": "Sunumdaki tablo (Avustralya Uyku Sağlığı Derneği kılavuzu) şöyledir:\n\n- **Yeni doğanlar (0-2 ay):** 14-17 saat\n- **Bebekler (4-11 ay):** 12-15 saat\n- **Küçük çocuklar (1-2 yaş):** 11-14 saat\n- **Okul öncesi (3-5 yaş):** 10-13 saat\n- **İlkokul çocukları:** 9-11 saat\n- **8-12 yaş ve ergenler:** 8-10 saat\n- **Yetişkinler:** 7-9 saat",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "u2",
+   "cat": "uyku",
+   "q": "Yatmadan ne kadar önce ekran kapatılmalı?",
+   "alt": [
+    "yatmadan önce ekran",
+    "uykudan önce tablet",
+    "90 dakika",
+    "gece telefon",
+    "uyumadan önce telefon",
+    "akşam ekran",
+    "öğle uykusundan önce ekran"
+   ],
+   "kw": [
+    "90",
+    "dakika",
+    "yatmadan",
+    "uykudan önce",
+    "gece",
+    "akşam"
+   ],
+   "a": "Sunuma göre **uyku vaktinden önceki 90 dakika** içinde ekran başında zaman geçirmek uykuya dalmayı geciktirir ve bundan kaçınmak gerekir.\n\nBu kural hem **gece** hem **gündüz (öğle) uykusu** için geçerlidir. Okul öncesi ve okul çağında da yatmadan önce çok hızlı değişen, yoğun aksiyonlu (seri ateş edilen) içeriklerden uzak durulmalıdır; bunlar beyni aşırı uyarır ve rahatlamayı zorlaştırır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "u3",
+   "cat": "uyku",
+   "q": "Yatak odasında televizyon, tablet ya da telefon olmalı mı?",
+   "alt": [
+    "yatak odasında tablet",
+    "odada telefon",
+    "yatak odasında televizyon",
+    "telefonla uyuyor",
+    "odasına telefon götürüyor",
+    "cihazlar odada kalmalı mı"
+   ],
+   "kw": [
+    "yatak odası",
+    "oda",
+    "telefon",
+    "bildirim",
+    "şarj"
+   ],
+   "a": "Hayır. Sunuma göre **yatak odaları teknolojisiz alanlar** olarak korunmalıdır:\n\n- Ekran kullanımı (özellikle tablet ve akıllı telefon) uykuya dalmayı geciktirir ve uyku düzenini bozar.\n- **Uyarılar ve bildirimler** uyku döngülerinde kesintiye yol açabilir.\n- Görünürlük ve şeffaflık açısından da cihazlar evin ortak alanlarında tutulmalı, odalara götürülmesine izin verilmemelidir.\n\nPratik bir yol: Cihazları geceleri odanın dışında, ortak bir alanda şarj edin.",
+   "src": "sunum",
+   "srcNote": "Ortak alanda şarj önerisi yaygın bir uygulama önerisidir.",
+   "ages": []
+  },
+  {
+   "id": "o1",
+   "rel": [
+    "o2",
+    "o3",
+    "o4"
+   ],
+   "cat": "ofke",
+   "q": "Tekno-öfke nöbeti nedir?",
+   "alt": [
+    "tekno öfke",
+    "teknoöfke",
+    "tablet alınca ağlıyor",
+    "telefonu alınca kriz",
+    "ekranı kapatınca sinirleniyor",
+    "öfke nöbeti",
+    "tantrum"
+   ],
+   "kw": [
+    "tekno-öfke",
+    "öfke",
+    "nöbet",
+    "kriz",
+    "ağlama",
+    "sinir",
+    "kapatınca"
+   ],
+   "a": "Sunuma göre çocukların ekran başında geçirdiği zamanı düzenlemek genellikle **büyük yaygaranın kopması** demektir; buna **tekno-öfke nöbeti** denir.\n\n- Dijital dünyada büyüyen pek çok çocuk için teknoloji **oksijen gibidir**; onu bir araç değil oyuncak olarak görür ve istediği zaman kullanmayı hakkı sayar.\n- Ama her ayrıcalıkla birlikte sorumluluk gelir: Görevimiz çocuklara teknolojiyi sorumlu kullanmayı, **kapatabilmeyi** ve teknolojinin **oyuncak değil araç** olduğunu öğretmektir.\n- **Öfke nöbetleri çocuk gelişiminin normal bir parçasıdır.**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "o2",
+   "cat": "ofke",
+   "q": "Çocuklar neden tekno-öfke nöbeti geçirir?",
+   "alt": [
+    "neden öfkeleniyor",
+    "tekno öfkenin sebepleri",
+    "akışın kesintiye uğraması",
+    "dopamin krizi",
+    "dopamin",
+    "neden ekrandan kopamıyor"
+   ],
+   "kw": [
+    "neden",
+    "sebep",
+    "akış",
+    "dopamin",
+    "kriz",
+    "dil becerisi"
+   ],
+   "a": "Sunuma göre üç temel sebep vardır:\n\n- **Akışın kesintiye uğraması:** Çocuk bir oyuna ya da üretime kendini kaptırdığında psikolojik bir **akış** durumuna geçer; zaman durmuş gibidir. Kapatması istenince bu akış kesilir ve büyük bir öfke oluşur.\n- **Dopamin krizleri:** Oyun ve uygulamalardaki ödüller dopamini aniden yükseltir; çocuk ödüllere koşullanır ve daha fazlasını ister. Cihazı kapatmak bazı çocuklarda dopamin krizine yol açar.\n- **Dil becerisi noksanlıkları:** Küçük çocuklar cihaz kapatılınca hissettiklerini ifade edecek kelimelere sahip değildir; bastırılmış duygularını öfke nöbetiyle dışa vururlar.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "o3",
+   "rel": [
+    "o4",
+    "o2"
+   ],
+   "cat": "ofke",
+   "q": "Tekno-öfke nöbetlerinden kaçınmak için ne yapabilirim?",
+   "alt": [
+    "tekno öfkeyi önlemek",
+    "öfke nöbetini önleme",
+    "ekranı kavgasız kapatmak",
+    "tableti nasıl bıraktırırım",
+    "ekran bırakma",
+    "zamanlayıcı kullanmak",
+    "kötü polis"
+   ],
+   "kw": [
+    "kaçınmak",
+    "önlemek",
+    "kural",
+    "zamanlayıcı",
+    "miktar",
+    "yedek plan",
+    "kötü polis",
+    "kapatma"
+   ],
+   "a": "Sunumdaki **tekno-öfke nöbetlerinden kaçınmak için ipuçları:**\n\n- **Katı kurallar** belirleyip uygulayın.\n- **Süreye değil miktara** odaklanın (ör. “2 bölüm”, “şu seviyeye kadar”).\n- **Zamanlayıcı** kullanın.\n- Cihazları **kendilerinin kapatması** için çocukları teşvik edin.\n- **Yedek planınız** olsun (ekrandan sonra ne yapılacağı belli olsun).\n- **Kötü polisi oynayın** (kuralı zamanlayıcı ya da plan koysun).\n\nOkul öncesi çocuklar için ayrıca: Kapatmadan önce **iki yumuşak hatırlatma** yapın ve kurallara uymamanın sonuçlarını uygulayın.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "o4",
+   "rel": [
+    "o3",
+    "o2"
+   ],
+   "cat": "ofke",
+   "q": "Tekno-öfke nöbeti sırasında nasıl davranmalıyım?",
+   "alt": [
+    "öfke nöbeti anında ne yapmalı",
+    "kriz anında ne yapmalıyım",
+    "tekno öfke ile başa çıkmak",
+    "ağlarken telefonu geri vermeli miyim",
+    "taleplerine boyun eğmek",
+    "evet ya da belki"
+   ],
+   "kw": [
+    "başa çıkmak",
+    "nöbet sırasında",
+    "boyun eğmek",
+    "evet",
+    "belki",
+    "güven",
+    "rahatlık",
+    "dinlemek"
+   ],
+   "a": "Sunumdaki **“Tekno-öfke nöbetleriyle nasıl başa çıkabilirim?”** önerileri:\n\n- Taleplerini **saygılı biçimde dinleyin.**\n- **Güven ve rahatlık** sunun.\n- Rahatsızlık hissettiğiniz için **taleplerine boyun eğmeyin.**\n- **Duygularınızı ifade edin.**\n- **“Evet” ya da “belki” demekten kaçının.**\n- Öfke nöbeti yatıştıktan sonra gelecekteki durumları nasıl daha iyi idare edebileceğinizi **birlikte konuşun.**\n\nUnutmayın: Öfke nöbetleri gelişimin normal bir parçasıdır; tutarlılık en güçlü aracınızdır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "o5",
+   "rel": [
+    "o2",
+    "o3",
+    "o4"
+   ],
+   "cat": "ofke",
+   "q": "Öfke (tekno-öfke) nöbetleri normal midir?",
+   "alt": [
+    "öfke nöbetleri normal midir",
+    "öfke nöbetleri normal mi",
+    "tekno öfke normal mi",
+    "çocuğumun öfke nöbeti geçirmesi normal mi",
+    "tablet alınca kriz geçirmesi normal mi",
+    "ekran kapatınca ağlaması normal mi",
+    "öfke nöbeti geçirmesi doğal mı"
+   ],
+   "kw": [
+    "normal",
+    "doğal",
+    "öfke nöbeti",
+    "tekno-öfke"
+   ],
+   "a": "**Evet, normaldir.** Sunuma göre öfke nöbetleri çocuk gelişiminin normal ve temel bir parçasıdır; tekno-öfke nöbetleri de özellikle okul öncesi dönemde sık görülür ve genellikle cihaz kapandığında düşen **dopamin** seviyesinden kaynaklanır.\n\nÇocuk bir oyuna ya da uygulamaya kendini kaptırdığında “akış” hâline girer; ekranı kapatmak bu akışı aniden keser. Küçük çocuklar o anda hissettiklerini anlatacak kelimelere de henüz sahip olmadığı için duygularını öfkeyle dışa vurur.\n\nNormal olması, nöbete boyun eğmek gerektiği anlamına gelmez: Sakin kalın, duygusunu saygıyla dinleyin, “evet” ya da “belki” demeden kuralınızda tutarlı olun ve nöbet geçtikten sonra bir dahaki sefere nasıl daha iyi idare edebileceğinizi birlikte konuşun.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "o6",
+   "rel": [
+    "o3",
+    "k25",
+    "k58"
+   ],
+   "cat": "ofke",
+   "q": "Hangi zamanlayıcıyı kullanmalıyım, zamanlayıcı nasıl kullanılır?",
+   "alt": [
+    "hangi zamanlayıcıyı kullanmam gerekir",
+    "zamanlayıcı nasıl kullanılır",
+    "zamanlayıcı kullanın ne demek",
+    "ekran süresi için zamanlayıcı",
+    "hangi zamanlayıcı",
+    "zaman ayarlayıcı",
+    "tekno jeton nedir",
+    "ekran zamanı programı",
+    "ekran süresi uygulaması",
+    "süre sınırlama uygulaması"
+   ],
+   "kw": [
+    "zamanlayıcı",
+    "zaman ayarlayıcı",
+    "tekno-jeton",
+    "jeton",
+    "kum saati",
+    "ekran süresi programı"
+   ],
+   "a": "Sunum belirli bir marka ya da uygulama önermez; önemli olan **süreyi sizin değil, zamanlayıcının bitirmesidir.** Böylece “kötü polis” zamanlayıcı olur ve tekno-öfke azalır. Sunumda geçen yöntemler şunlardır:\n\n- **Zamanlayıcı / zaman ayarlayıcı:** Ekran başlamadan kurulur, çocuk ne kadar süresi kaldığını görebilir.\n- **Basılı ekran zamanı programı:** Hangi gün ne kadar ekran kullanılacağını gösteren, buzdolabına asılabilecek bir çizelge.\n- **Tekno-jetonlar:** Her jeton belirli bir ekran süresine karşılık gelir; jetonlar bitince ekran da biter.\n- **Miktar sınırı:** Süre yerine izlenecek bölüm sayısını ya da oyunda gelinecek seviyeyi önceden belirlemek.\n- **Ebeveyn denetimi uygulaması** (özellikle 8-12 yaş): Kullanımı gözlemlemek ve düzenlemek için.\n\n**Pratik seçim (ek öneri):** Küçük çocuklar için **kum saati** ya da kalan süreyi renkle gösteren **görsel mutfak zamanlayıcısı** idealdir; çünkü ekran dışındadır ve süreyi somut olarak görürler. Büyük çocuklarda telefon ve tabletlerin kendi **ekran süresi / aile denetimi** ayarları kullanılabilir.\n\nNasıl kullanılır: Süreyi baştan birlikte belirleyin, bitmeden **iki yumuşak hatırlatma** yapın ve süre dolunca cihazı **çocuğun kendisinin kapatmasını** teşvik edin.",
+   "src": "sunum",
+   "srcNote": "Yöntemler sunumdan; kum saati ve cihaz ayarları ek öneridir.",
+   "ages": []
+  },
+  {
+   "id": "a1",
+   "cat": "alan",
+   "q": "Teknolojisiz zaman ve bölgeler nasıl yönetilir?",
+   "alt": [
+    "teknolojisiz alanlar",
+    "ekransız alanlar",
+    "teknolojisiz zamanlar",
+    "hangi zamanlarda ekran olmamalı",
+    "evde ekransız bölgeler",
+    "ekransız pazar",
+    "dijital tatil",
+    "dijital detoks",
+    "nerelerde kullanmamalıyız",
+    "peki nerelerde kullanmamalıyız",
+    "teknoloji nerelerde kullanılmamalı",
+    "hangi yerlerde ekran olmamalı",
+    "nerede teknoloji kullanılmaz"
+   ],
+   "kw": [
+    "teknolojisiz",
+    "ekransız",
+    "alan",
+    "bölge",
+    "pazar",
+    "tatil",
+    "detoks",
+    "zaman"
+   ],
+   "a": "Sunumda **“Teknolojisiz zaman ve bölgeleri nasıl yöneteceğiz?”** başlığı altında:\n\n**Teknolojisiz zamanlar**\n- **Uykudan önce:** Son 90 dakika ekran yok.\n- **Okuldan önce:** Beyni aşırı uyaran, hızlı değişen aksiyonlu içerikten kaçının.\n- **Ekransız pazar günleri / dijital tatiller** planlayın — nasıl belirlediğiniz değil, çocuğun düğmeyi kapatıp zaman geçirmesi önemli.\n- **Oynarken:** Arka planda çalışan medya dil gelişimine zararlı olabilir.\n- **Kullanılmadığında:** Cihazları kapatın.\n\n**Teknolojisiz bölgeler**\n- **Oyun alanları:** Çocuklar dikkatleri dağılmadan oyuna odaklansın.\n- **Yatak odaları:** Uyku hijyeni, görünürlük ve şeffaflık için.\n- **Yemek yenen yerler:** Akşam yemeği sohbetlerini korumak ve tat almaya odaklanmak için.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "a2",
+   "cat": "alan",
+   "q": "Okula gitmeden önce ekran kullanılmalı mı?",
+   "alt": [
+    "okuldan önce ekran",
+    "sabah çizgi film",
+    "sabah tablet",
+    "okul öncesi sabah televizyon"
+   ],
+   "kw": [
+    "okuldan önce",
+    "sabah",
+    "aksiyon",
+    "uyarılma"
+   ],
+   "a": "Sunuma göre okuldan önce **beyni aşırı uyaracağı için seri ateş edilen, hızlı değişen görüntüler içeren ekran aksiyonundan** kaçınılmalıdır. Bunlar çocukların okulda odaklanmasını ve sakinleşmesini zorlaştırabilir. Sabahları sakin, ekransız bir rutin tercih edin.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "a3",
+   "cat": "alan",
+   "q": "Teknolojisiz zamanları nasıl değerlendirebiliriz? (Ailece ekransız etkinlikler)",
+   "alt": [
+    "ekransız etkinlikler",
+    "ailece etkinlik",
+    "teknoloji yerine ne yapabiliriz",
+    "çocukla ne oynayabilirim",
+    "ekran yerine aktivite",
+    "teknolojiden uzak aktiviteler",
+    "sıkıldığında ne yapsın",
+    "teknolojisiz zamanları nasıl değerlendirmeliyiz",
+    "teknolojisiz zamanlarda ne yapabiliriz",
+    "ekransız zamanı nasıl değerlendiririz",
+    "ekransız pazar günü ne yapılır",
+    "dijital tatilde ne yapabiliriz",
+    "boş zamanı nasıl değerlendirmeli",
+    "ekransız vakit geçirme önerileri"
+   ],
+   "kw": [
+    "etkinlik",
+    "aktivite",
+    "ailece",
+    "oyun",
+    "ekran yerine",
+    "doğa",
+    "park"
+   ],
+   "a": "Sunuma göre ebeveynlerin yapabileceği en önemli şey çocuklara **dengeli deneyimler** sunmaktır. Teknolojisiz zamanlar boş bırakılacak bir yasak değil; ağaca tırmanmak, kumdan kale yapmak, arkadaşlarla koşturmak ve bisiklete binmek gibi çocukluğun temel deneyimlerine ayrılan fırsatlardır. Bu zamanları birlikte şöyle değerlendirebilirsiniz:\n\n- **Açık havada plansız oyun**, ağaca tırmanma, kumdan kale yapma, koşturma, **bisiklete binme**\n- Parklara, oyun alanlarına, plaj/göllere gitmek; **bahçıvanlık**\n- **Top ve balon oyunları**, hareket oyunları, zıplama, sekme\n- **Masa, kart ve kurallı oyunlar**, **yapboz**, strateji ve mantık oyunları\n- **Hikâye anlatmak**, **gerçek kitaplar okumak**\n- **Müzik, şarkı, tekerleme ve dans**\n- Blok, kum ve su gibi **gerçek malzemelerle** deney ve oyun\n- Markette **zihinden liste** oyunu\n- Spor dersleri (tenis, futbol, basketbol, savaş sanatları), **yeni bir dil ya da enstrüman**\n- **Ekransız pazar günleri** ve dijital tatiller\n\nSunum ayrıca sessizliğin de önemli olduğunu hatırlatır: **Beyinlerinin boş zamana ihtiyacı vardır!**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "a4",
+   "cat": "alan",
+   "q": "Çocuğun sıkılması kötü bir şey mi? Ekranı dijital emzik olarak kullanmak doğru mu?",
+   "alt": [
+    "dijital emzik",
+    "sıkılınca tablet vermek",
+    "ağlayınca telefon vermek",
+    "susturmak için tablet",
+    "çocuğu oyalamak için telefon",
+    "can sıkıntısı",
+    "boş zaman",
+    "sakinleştirmek için ekran",
+    "çocuğum sürekli sıkılıyorum diyor",
+    "sıkılıyorum diyor",
+    "canım sıkılıyor diyor"
+   ],
+   "kw": [
+    "emzik",
+    "sıkılma",
+    "sıkıntı",
+    "oyalamak",
+    "sakinleştirmek",
+    "boş zaman",
+    "susturmak"
+   ],
+   "ages": [
+    "2-5"
+   ],
+   "a": "Sunuma göre ekranları sürekli **“dijital emzik”** gibi kullanmaktan kaçının (ama ara sıra gerektiğinde de suçluluk hissetmeyin).\n\n- Çocukların **duygularıyla başa çıkmasına** imkân tanıyın; sıkıntı, hayal kırıklığı ya da öfkeyi hafifletmek için hemen ekrana yönelmeyin.\n- Sessizlik fırsatları sağlayın — çocuğun **daima eğlendirilmesini istemeyiz.**\n- **Beyinlerinin boş zamana ihtiyacı vardır!**",
+   "src": "sunum"
+  },
+  {
+   "id": "i0",
+   "cat": "ipucu",
+   "q": "Teknolojinin bilinçli kullanımı için ebeveynlere genel ipuçları nelerdir?",
+   "alt": [
+    "genel ipuçları",
+    "ebeveynlere öneriler",
+    "ne yapmalıyım",
+    "teknoloji ipuçları",
+    "bilinçli kullanım için öneriler",
+    "ebeveyn olarak neler yapabilirim",
+    "teknoloji konusunda tavsiyeler",
+    "dijital ebeveynlik önerileri"
+   ],
+   "kw": [
+    "ipucu",
+    "öneri",
+    "tavsiye",
+    "ebeveyn",
+    "ne yapmalı"
+   ],
+   "a": "Sunumdaki **genel teknoloji ipuçları:**\n\n- Tüm cihazlarda **ebeveyn denetimi** kurun (ama tek başına güvenliği garanti etmez; aktif gözlem şart).\n- Cihazları evin **ortak alanlarında** tutun; odalara götürülmesin.\n- Bir **Medya Yönetim Planı** oluşturun (neden, ne zaman, nerede, ne kadar, kiminle).\n- Ekran zamanına **sınır** getirin ama **içeriğe** de bakın; uykudan önceki 90 dakika ekran yok.\n- Sağlıklı süreye karar verirken **yedi yapıtaşını** gözetin.\n- Mümkünse teknolojiyi **birlikte kullanın**; sanal dünyada öğrendiklerini gerçek hayata aktarmalarına yardım edin.\n- Sağlıklı **dinleme, görme ve duruş** alışkanlıkları öğretin.\n- **Kendiniz örnek olun**; yeşil zaman ile ekran zamanını dengeleyin.\n- Yaşa uygun içerikler için **Common Sense Media**'yı takip edin.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "i7",
+   "rel": [
+    "i1",
+    "x13",
+    "i2"
+   ],
+   "cat": "ipucu",
+   "q": "Çocuklarımızın akıllı telefonlarını kontrol etmeli miyiz?",
+   "alt": [
+    "akıllı telefonları kontrol etmeli miyiz",
+    "akıllı telefonları kontrol etmeliyiz",
+    "çocuğumun telefonunu kontrol etmeli miyim",
+    "çocuğun telefonunu denetlemeli miyim",
+    "telefonunu kontrol etmek doğru mu",
+    "çocuğun telefonunu izlemek",
+    "telefonuna takip uygulaması kurmalı mıyım",
+    "mesajlarını okumalı mıyım",
+    "telefonunu karıştırmalı mıyım",
+    "telefon denetimi",
+    "akıllı telefon kontrolü",
+    "tabletini kontrol etmeli miyim",
+    "internet geçmişine bakmalı mıyım",
+    "çocuğun telefonunda ne yaptığını nasıl bilirim",
+    "yaşa göre denge nasıl olmalı",
+    "telefon denetiminde yaşa göre denge"
+   ],
+   "kw": [
+    "kontrol",
+    "denetim",
+    "denetlemek",
+    "izlemek",
+    "takip",
+    "akıllı telefon",
+    "telefon",
+    "gözetim"
+   ],
+   "ages": [
+    "2-5",
+    "5-8",
+    "8-12",
+    "12+"
+   ],
+   "a": "Evet, ama **gizli takip ve yasak yerine açık, yaşa uygun ve ilişkiye dayalı** bir kontrolle. Sunumun bu konudaki önerileri:\n\n- **Tüm cihazlarda ebeveyn denetimi kurun**, ancak bunun çocuğun internet güvenliğini **tümüyle garanti etmediğini** unutmayın. Asıl koruma; çocuğu **aktif biçimde gözlemlemek** ve onunla **yakın ilişki** kurmaktır.\n- Cihazları evin **ortak alanlarında** kullandırın; yatak odasına götürülmesin. Bu, görünürlük ve şeffaflık sağlar.\n- Telefonun **neden, ne zaman, nerede, ne kadar ve kiminle** kullanılacağını içeren bir **Medya Yönetim Planı / yazılı sözleşme** hazırlayın. Kontrolün kurallarını da buraya yazın.\n- **Sadece süreye değil içeriğe** bakın: ne izlediği, ne oynadığı, kiminle konuştuğu.\n- 8-12 yaşta internetteki yaşamına **aktif katılın ve düzenli sohbet edin**; endişeniz varsa bir **denetim aracıyla** kullanımı gözlemleyip düzenlemesine yardım edebilirsiniz.\n\n**Yaşa göre denge:**\n- **Küçük yaşlarda:** Cihazı birlikte kullanın; uygulama ve içerik seçimi ebeveynde olsun.\n- **8-12 yaş:** Ebeveyn denetimi + ortak alan + yazılı sözleşme + düzenli sohbet.\n- **Ergenlik:** Neyi neden denetlediğinizi **açıkça söyleyin**; gizlice mesaj okumak güveni zedeleyebilir. Yaşı büyüdükçe denetimi azaltıp sorumluluğu artırın.\n\n**Nihai hedef çocuğun otokontrol kazanmasıdır.** Bir sorun yaşadığında size cezalandırılmadan anlatabileceğini bilmesi, her denetim uygulamasından daha güçlü bir korumadır.",
+   "src": "sunum",
+   "srcNote": "Ebeveyn denetimi, ortak alan, medya planı ve 8-12 yaş önerileri sunumdan; ergenlik dengesi ek öneridir."
+  },
+  {
+   "id": "i8",
+   "rel": [
+    "i4",
+    "r4",
+    "k58"
+   ],
+   "cat": "ipucu",
+   "q": "Çocuklara cihaz kullanırken hangi sağlıklı alışkanlıkları kazandırmalıyız?",
+   "alt": [
+    "çocuklara cihaz kullanırken nasıl alışkanlıklar kazandırmalıyız",
+    "cihaz kullanırken sağlıklı alışkanlıklar",
+    "sağlıklı dinleme görme ve duruş alışkanlıkları",
+    "tablet kullanırken nasıl oturmalı",
+    "telefon kullanırken duruş",
+    "kulaklık kullanımı",
+    "ses seviyesi ne olmalı",
+    "ekrana bakarken göz sağlığı nasıl korunur",
+    "cihaz kullanım alışkanlıkları",
+    "ekran başında doğru oturma",
+    "çocuğa doğru cihaz kullanımını nasıl öğretirim",
+    "sağlıklı ekran alışkanlıkları"
+   ],
+   "kw": [
+    "alışkanlık",
+    "dinleme",
+    "görme",
+    "duruş",
+    "ses seviyesi",
+    "kulaklık",
+    "göz",
+    "cihaz kullanırken"
+   ],
+   "a": "Sunuma göre çocuklara **cihaz kullanırken sağlıklı dinleme, görme ve duruş alışkanlıkları** öğretmeliyiz. Bunu üç başlıkta uygulayabilirsiniz:\n\n- **Dinleme:** Telefon, tablet ve müzik çalan cihazlarda **maksimum ses seviyesini sınırlayın** ve çocuğunuza **dış sesleri kesen kulaklıklar** kullandırın; böylece sesi yükseltme ihtiyacı azalır.\n- **Görme:** Ekran kullanırken **20-20-20-20 kuralını** uygulatın: her 20 dakikada bir, yaklaşık 6 metre (20 feet) uzağa 20 saniye bakmak ve 20 kez göz kırpmak.\n- **Duruş:** **Kötü duruşu düzeltin**; uzun süre aynı pozisyonda, özellikle oyun konsolu başında kambur oturmak kas-iskelet sorunlarına yol açabilir. Uzun pasif süreleri hareketle kesintiye uğratın.\n\nBu alışkanlıkları en iyi **örnek olarak** öğretirsiniz: Siz de sesi kısık dinleyip mola verdiğinizde çocuk bunu taklit eder. Sunum ayrıca uykudan önceki 90 dakika ekran kullanılmamasını ve cihazların yatak odasına götürülmemesini önerir.",
+   "src": "sunum",
+   "srcNote": "Sağlık riskleri, 5-8 yaş ve genel teknoloji ipuçları bölümlerinden derlenmiştir; 20-20-20-20 kuralının açılımı göz sağlığı kaynaklarındandır.",
+   "ages": []
+  },
+  {
+   "id": "i1",
+   "cat": "ipucu",
+   "q": "Ebeveyn denetimi yeterli mi?",
+   "alt": [
+    "ebeveyn denetimi",
+    "parental control",
+    "denetim uygulaması",
+    "filtre yeterli mi",
+    "ebeveyn kontrolü",
+    "çocuk kilidi"
+   ],
+   "kw": [
+    "ebeveyn denetimi",
+    "denetim",
+    "filtre",
+    "kontrol",
+    "uygulama"
+   ],
+   "a": "Tek başına yeterli değil. Sunuma göre **tüm cihazlarda ebeveyn denetimini kurun**, ama bunun çocuğunuzun internet güvenliğini **tümüyle garanti etmediğini** unutmayın.\n\n- Çocuklarınız internette gezinirken onları **aktif biçimde gözlemleyin** ve onlarla yakın ilişki kurun.\n- Cihazları evin **ortak kullanılan alanlarında** tutun.\n- 8-12 yaşta, internette ne kadar vakit geçirdiklerinden endişeleniyorsanız bir **teknoloji denetim aracı** ile gözlemleyebilir ve kullanımı düzenlemelerine yardım edebilirsiniz. **Nihai hedef çocuğun otokontrol kazanmasıdır.**",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "i2",
+   "cat": "ipucu",
+   "q": "Medya Yönetim Planı (aile medya planı) nedir, nasıl hazırlanır?",
+   "alt": [
+    "medya yönetim planı",
+    "aile medya planı",
+    "medya planı",
+    "ekran sözleşmesi",
+    "teknoloji sözleşmesi",
+    "aile kuralları",
+    "yazılı sözleşme",
+    "family media plan",
+    "evde kurallarımız yok nereden başlamalıyım",
+    "ekran kuralları nasıl konur",
+    "kural koymak",
+    "nereden başlamalıyım"
+   ],
+   "kw": [
+    "medya",
+    "plan",
+    "sözleşme",
+    "kural",
+    "yönetim"
+   ],
+   "a": "Sunuma göre **Medya Yönetim Planı**, çocukların teknolojiyi **neden, ne zaman, nerede, ne kadar ve kiminle** kullanabileceğinin ayrıntılarını içeren bir plandır.\n\n- Yazılı resmi bir belge ya da sözlü bir plan olabilir.\n- Çocuk büyüdükçe ve dijital ilgileri değiştikçe **tekrar dönüp güncellenmelidir.**\n- 8-12 yaş için önerisi: Hangi teknolojiyi ne zaman, nerede, kiminle ve ne kadar süreyle kullanabileceğini net belirten **ortak, yazılı bir sözleşme** hazırlayın ve düzenli gözden geçirin.\n\nPlana neler eklenebilir: ekransız saatler ve alanlar, yatmadan önce kapatma saati, ödev/ders önceliği, cihazların gece nerede şarj edileceği, kurallara uymamanın sonuçları.\n\nİpucu: Amerikan Pediatri Akademisi'nin (AAP) çevrimiçi **Family Media Plan** aracı bu planı hazırlamak için hazır bir şablon sunar.",
+   "src": "sunum",
+   "srcNote": "Tanım ve öneriler sunumdan; AAP aracı ek bilgidir.",
+   "ages": []
+  },
+  {
+   "id": "i3",
+   "cat": "ipucu",
+   "q": "Common Sense Media nedir?",
+   "alt": [
+    "common sense media",
+    "yaşa uygun uygulama nasıl bulunur",
+    "hangi oyun uygun",
+    "uygulama önerisi",
+    "film yaş sınırı",
+    "içerik değerlendirme sitesi"
+   ],
+   "kw": [
+    "common sense",
+    "uygulama",
+    "film",
+    "yaşa uygun",
+    "değerlendirme"
+   ],
+   "a": "Sunumda 0-18 yaş arası çocuklara uygun en güncel teknolojileri, uygulamaları, filmleri ve oyunları takip edebilmek için **Common Sense Media**'nın kullanılması önerilir. Bu platform içerikleri yaşa uygunluk, şiddet, dil ve eğitsel değer açısından değerlendirir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "i4",
+   "cat": "ipucu",
+   "q": "20-20-20 kuralı nedir?",
+   "alt": [
+    "20-20-20",
+    "20 20 20 kuralı",
+    "göz sağlığı kuralı",
+    "ekrana bakarken göz molası",
+    "göz yorgunluğu",
+    "20-20-20-20 kuralı"
+   ],
+   "kw": [
+    "20-20-20",
+    "göz",
+    "mola",
+    "kural",
+    "yorgunluk"
+   ],
+   "a": "Sunumun 5-8 yaş önerilerinde ekran kullanırken **20-20-20-20 Kuralı**'nın uygulanması tavsiye edilir.\n\nGöz sağlığı için yaygın kullanılan şekliyle:\n- Her **20 dakikada** bir,\n- **20 feet (yaklaşık 6 metre)** uzaktaki bir noktaya,\n- **20 saniye** boyunca bakın,\n- ve dördüncü 20 olarak **20 kez göz kırpın** (göz kuruluğuna karşı).\n\nBuna ek olarak sunum; kötü duruşu düzeltmeyi, cihazlarda **maksimum ses seviyesi** ayarlamayı ve dış sesleri kesen kulaklıklar kullanmayı önerir.",
+   "src": "sunum",
+   "srcNote": "Kuralın adı sunumdan; açılımı göz sağlığı kaynaklarındaki yaygın tanımdır.",
+   "ages": []
+  },
+  {
+   "id": "i5",
+   "cat": "ipucu",
+   "q": "Yeşil zaman nedir?",
+   "alt": [
+    "yeşil zaman",
+    "doğada zaman",
+    "açık hava",
+    "green time"
+   ],
+   "kw": [
+    "yeşil zaman",
+    "doğa",
+    "açık hava",
+    "dışarı"
+   ],
+   "a": "Sunumda ebeveynlere **“Yeşil zamanınız ile ekran zamanınızı dengeleyin”** önerisi verilir. **Yeşil zaman**, doğada ve açık havada geçirilen ekransız zamandır: parkta yürüyüş, bahçe işleri, bisiklet, oyun alanı, plaj ya da göl kenarı gibi.\n\nÇocuklar için de açık havada plansız oyun, sunuma göre **en doğal öğrenme biçimidir** ve tüm yürütücü işlev becerilerini geliştirir.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "i6",
+   "cat": "ipucu",
+   "q": "Ekranı ceza ya da ödül olarak kullanmalı mıyım?",
+   "alt": [
+    "ekran ceza",
+    "ekranı ödül olarak vermek",
+    "tableti cezalandırma",
+    "ceza olarak telefonu almak",
+    "teknoloji hediye mi",
+    "ödül olarak tablet"
+   ],
+   "kw": [
+    "ceza",
+    "ödül",
+    "hediye",
+    "cezalandırma"
+   ],
+   "ages": [
+    "5-8"
+   ],
+   "a": "Sunuma göre bu yaştaki çocuklara teknolojinin **bir hediye ya da oyuncak değil, bir araç** olduğunu öğretin. **Ekranlardan uzak durmayı bir cezalandırma biçimi olarak kullanmaktan kaçının**; ekranların, hayatlarını tamamlayan bir parça olmasını isteriz.\n\nBunun yerine kurallar ve sonuçlar önceden belli olsun: Çocuk kurala uymazsa uygulayacağınız **net ve tutarlı sonuçlar** olsun.",
+   "src": "sunum"
+  },
+  {
+   "id": "k05",
+   "rel": [
+    "o3",
+    "a4",
+    "y2b"
+   ],
+   "cat": "yas",
+   "q": "0-5 yaş arası çocuklarda teknolojiyle ilgili hangi sorunlar yaşanır?",
+   "alt": [
+    "0-5 yaş arası çocuğu olan veliler için çocukların sorun çıkaracağı teknolojik durumlar",
+    "çocukların sorun çıkartacağı teknolojik durumlar",
+    "teknoloji yüzünden hangi sorunlar yaşanır",
+    "küçük çocuklarda teknoloji sorunları",
+    "okul öncesi çocuklarda teknoloji sorunları",
+    "teknoloji kaynaklı sorunlar",
+    "teknolojiyle ilgili sorun durumları",
+    "0-5 yaş teknoloji sorunları",
+    "küçük çocuk teknoloji yüzünden sorun çıkarıyor",
+    "teknoloji yüzünden çocuk sorun çıkarıyor"
+   ],
+   "kw": [
+    "sorun",
+    "sorunlar",
+    "sorun çıkarmak",
+    "problem",
+    "durumlar",
+    "veli",
+    "0-5"
+   ],
+   "ages": [
+    "0-2",
+    "2-5"
+   ],
+   "a": "Sunuma göre 0-5 yaş arası çocukları olan ailelerin teknolojiyle ilgili en sık karşılaştığı sorun durumları şunlardır:\n\n- **Ekranı kapatırken tekno-öfke nöbetleri:** Oyuna dalmış çocuğun “akışı” kesilir, cihaz kapanınca dopamini düşer ve duygusunu anlatacak kelimeleri henüz yoktur. Çözüm: süreyi baştan belirleyin, **zamanlayıcı** kullanın, kapatmadan önce **iki yumuşak hatırlatma** yapın.\n- **Ekranın “dijital emzik” hâline gelmesi:** Çocuk ağladığında ya da sıkıldığında hemen telefon verilirse duygularıyla başa çıkmayı öğrenemez.\n- **Yemekte ekran alışkanlığı:** Tablet olmadan yemek yememe, sağlıksız atıştırma ve yeme alışkanlıklarının bozulması.\n- **Uyku sorunları:** Yatmadan önceki 90 dakikada ve yatak odasında ekran kullanımı uykuya dalmayı geciktirir.\n- **Dil gelişiminde gecikme riski:** Arka planda sürekli açık televizyon, evde konuşulan kelime sayısını ve oyundaki dikkati azaltır; bebek videoları dil becerilerini geliştirmez.\n- **Hareketsizlik:** Bu yaşta çocuk tek seferde 1 saatten uzun hareketsiz kalmamalı ve günde 3 saat aktif olmalıdır; ekran bunun yerini alırsa fiziksel gelişim etkilenir.\n- **Gerçek deneyimlerin yerini alma (0-2 yaş):** Küçükler ekrandan, canlı görerek öğrendiklerinden iki kat daha yavaş öğrenir (aktarma noksanlığı); en iyi öğrenme gerçek etkileşimle olur.\n- **Korkutucu içerik ve haberler:** Okul öncesi çocuklar bunları anlamasalar da gözler ve içselleştirir.\n- **Ebeveynin tekno-ihmali:** Beslerken ya da oynarken telefona dalmak bebeğin ihtiyaç duyduğu göz temasını ve ilgiyi azaltır.\n\nÇocuğunuzda aşırı kullanım, sürekli huzursuzluk, uyku bozukluğu ya da eskiden sevdiği oyunlardan uzaklaşma gibi işaretler görürseniz bir uzmana danışın.",
+   "src": "sunum",
+   "srcNote": "Tekno-öfke, 0-2 ve 2-5 yaş, beslenme, uyku, dil ve fiziksel aktivite bölümlerinden derlenmiştir."
+  },
+  {
+   "id": "k02",
+   "cat": "yas",
+   "q": "0-2 yaş çocuklar için teknoloji önerileri nelerdir?",
+   "alt": [
+    "0-2 yaş",
+    "bebeğime telefon verebilir miyim",
+    "iki yaş altı ekran",
+    "1 yaşındaki çocuğum",
+    "bebek ekran önerileri",
+    "18 aylık",
+    "bebeğe tablet"
+   ],
+   "kw": [
+    "0-2",
+    "bebek",
+    "iki yaş altı",
+    "aylık"
+   ],
+   "ages": [
+    "0-2"
+   ],
+   "a": "Sunumdaki **0-2 yaş** önerileri:\n\n- Ekranları **çok tedbirli** kullanın; cihazların bir **yerine geçme etkisi** vardır. Ekran zamanı hayatın ilk iki yılında **en az seviyede** olmalı.\n- **Beyin yapısının yüzde 85'i ilk iki yılda oluşur**; mümkün olduğunca ekransız zaman sunun (ara sıra kullanırsanız suçluluk hissetmeyin).\n- **Birlikte izleyin**; izlenen şey hakkında konuşun, gerçek hayatla ilişkilendirin. Küçükler yetişkinle birlikte izlediğinde daha iyi öğrenir.\n- Gerçekten kullanmak istiyorsanız günde **en fazla 10-15 dakika** ile sınırlayın.\n- **Acele yok!** 30 aylığa kadar çocukların ekrandan öğrenmesi, canlı görerek öğrenmekten **iki kat uzun** sürer (aktarma noksanlığı).\n- İki yaş altı için en iyisi **gerçek yaşam etkileşimleri ve nesnelerdir**; ekranı gerçek deneyimleri tamamlamak için kullanın (ör. hayvanat bahçesinde fotoğraf çekip sonra o hayvanların videosunu izlemek).",
+   "src": "sunum"
+  },
+  {
+   "id": "k02b",
+   "cat": "yas",
+   "q": "Aktarma noksanlığı (video açığı) nedir?",
+   "alt": [
+    "aktarma noksanlığı",
+    "video deficit",
+    "ekrandan öğrenme",
+    "bebek ekrandan öğrenir mi",
+    "iki kat uzun",
+    "otuz aylık"
+   ],
+   "kw": [
+    "aktarma",
+    "noksanlık",
+    "ekrandan öğrenme",
+    "otuz ay",
+    "iki kat"
+   ],
+   "ages": [
+    "0-2"
+   ],
+   "a": "Sunuma göre küçük çocukların (**otuz aylığa kadar**) bir şeyi ekrandan öğrenmesi, canlı olarak görüp öğrenmelerinden **iki kat daha uzun sürer.** Buna **aktarma noksanlığı** denir: Çocuk ekranda gördüğünü gerçek dünyaya aktarmakta zorlanır.\n\nBu yüzden iki yaş altı için en iyisi gerçek yaşam etkileşimleri ve nesnelerdir; ekran deneyimleri bunları sadece tamamlamalıdır.",
+   "src": "sunum"
+  },
+  {
+   "id": "k25",
+   "cat": "yas",
+   "q": "2-5 yaş (okul öncesi) çocuklar için teknoloji önerileri nelerdir?",
+   "alt": [
+    "2-5 yaş",
+    "okul öncesi",
+    "anaokulu çocuğu ekran",
+    "3 yaşındaki çocuğum",
+    "4 yaşındaki çocuğum",
+    "okulöncesi öneriler",
+    "tekno jeton"
+   ],
+   "kw": [
+    "2-5",
+    "okul öncesi",
+    "okulöncesi",
+    "anaokulu",
+    "jeton"
+   ],
+   "ages": [
+    "2-5"
+   ],
+   "a": "Sunumdaki **2-5 yaş** önerileri:\n\n- Tekno-öfke nöbetleri normaldir (genellikle dopamin düşüşünden). Her gün **“ne kadar”** ekran olacağına dair **katı kurallar** koyun; kapatmadan önce **iki yumuşak hatırlatma** yapın, **zamanlayıcı** kullanın, cihazı **çocuğun kendisinin kapatmasını** teşvik edin ve kurala uymamanın sonuçlarını uygulayın.\n- Ekranı sürekli **dijital emzik** gibi kullanmayın; duygularla başa çıkmalarına izin verin.\n- Kimse izlemiyorsa **televizyonu kapatın.**\n- **Oyun alanlarını ve yatak odalarını** teknolojisiz tutun; uykudan önceki **90 dakika** ekran yok.\n- Sessizlik fırsatları sağlayın — **beyinlerinin boş zamana ihtiyacı var.**\n- Uygulama seçerken tüketim uygulamalarına ek olarak **içerik üretmeye** (dijital kitap) ve **iletişime** (sesini kaydedebileceği kitap uygulaması) teşvik edenleri seçin.\n- **Korkutucu içerik ve günlük haberlerden** uzak durun.\n- Süreyi düzenlemek için **zamanlayıcı, tekno-jeton**, bölüm sayısı ya da oyun seviyesi sınırı kullanın.\n- Sağlıklı ekran alışkanlıkları **erken yaşta** oluşturulmalı.\n- Süre: günde **en fazla 1 saat.**",
+   "src": "sunum"
+  },
+  {
+   "id": "k25b",
+   "cat": "yas",
+   "q": "Okul öncesi çocuklar haberleri izleyebilir mi?",
+   "alt": [
+    "çocuk haber izleyebilir mi",
+    "haberler",
+    "korkutucu içerik",
+    "güncel olaylar",
+    "deprem haberleri çocuk",
+    "savaş haberleri çocuk"
+   ],
+   "kw": [
+    "haber",
+    "korkutucu",
+    "güncel",
+    "olay"
+   ],
+   "ages": [
+    "2-5"
+   ],
+   "a": "Sunuma göre okul öncesi çocuklar etraftayken **korkutucu içerikten, günlük haberler ve güncel olaylar gibi programlardan** uzak durulmalıdır.\n\nBu yaştaki çocuklar bunları işleyecek bilişsel ve duygusal becerilere henüz sahip değildir; **hakkında konuşmasalar bile bunları gözler ve genellikle içselleştirirler.**",
+   "src": "sunum"
+  },
+  {
+   "id": "k58",
+   "cat": "yas",
+   "q": "5-8 yaş çocuklar için teknoloji önerileri nelerdir?",
+   "alt": [
+    "5-8 yaş",
+    "6 yaşındaki çocuğum",
+    "7 yaşındaki çocuğum",
+    "ilkokul birinci sınıf tablet",
+    "ilkokul çocuğu teknoloji",
+    "8 yaş ekran"
+   ],
+   "kw": [
+    "5-8",
+    "ilkokul",
+    "kulaklık",
+    "ses seviyesi"
+   ],
+   "ages": [
+    "5-8"
+   ],
+   "a": "Sunumdaki **5-8 yaş** önerileri:\n\n- Çocuğunuzun ekranda gördüklerini **gerçek yaşam deneyimleriyle ilişkilendirmesine** yardım edin; bu dil becerilerini destekler ve ekran zamanının gizli değil **ortak, eğlenceli bir deneyim** olduğunu öğretir.\n- **Okuldan ve yatmadan önce** çok hızlı değişen, yoğun ateş etmeli ekranlardan uzak durun; beyni aşırı uyarır.\n- Cihazlarda **maksimum ses seviyesi** ayarlayın, **dış sesleri kesen kulaklıklar** kullandırın.\n- **Kötü duruşu** düzeltin ve **20-20-20-20 Kuralı**'nı uygulatın.\n- Teknolojinin **hediye ya da oyuncak değil araç** olduğunu öğretin; ekrandan uzaklaştırmayı **ceza olarak kullanmayın.** Kurala uyulmazsa net sonuçlar olsun.\n- Günlük kullanım için **zaman ayarlayıcı** ya da **basılı ekran zamanı programı** kullanın. **Net olun ve planınıza bağlı kalın!**\n- Süre: eğlence amaçlı günde **en fazla 2 saat** (5-12 yaş önerisi).",
+   "src": "sunum"
+  },
+  {
+   "id": "k812",
+   "cat": "yas",
+   "q": "8-12 yaş çocuklar için teknoloji önerileri nelerdir?",
+   "alt": [
+    "8-12 yaş",
+    "9 yaşındaki çocuğum",
+    "10 yaşındaki çocuğum",
+    "11 yaşındaki çocuğum",
+    "12 yaşındaki çocuğum",
+    "ortaokul teknoloji",
+    "ön ergen"
+   ],
+   "kw": [
+    "8-12",
+    "ortaokul",
+    "ön ergen",
+    "sözleşme"
+   ],
+   "ages": [
+    "8-12"
+   ],
+   "a": "Sunumdaki **8-12 yaş** önerileri:\n\n- **Sosyal medyayı tanıtmakta acele etmeyin;** arkadaş baskısı altında olmadığından, yeterli olgunluğa, duygusal ve sosyal becerilere sahip olduğundan emin olun.\n- **Sosyalleşmeyi destekleyen, eğitici** oyunlar seçin; mümkünse **birlikte oynayın**, saldırgan ve şiddet içeren içerikten uzak durun.\n- E-kitap ve sesli kitaplar iyi alternatiflerdir ama **gerçek kitapların yerini almamalı.**\n- **Yatak odalarını teknolojisiz** tutun (bildirimler uyku döngüsünü bozar).\n- Ekran zamanını gözlemleyin; gerekirse bir **ebeveyn denetimi uygulaması** kullanın. **Nihai hedef: otokontrol.**\n- Uygunsuz içeriğe erişme (ya da üretme) riskini azaltmak için **düzenli sohbet** edin ve internetteki yaşamlarına **aktif katılın.**\n- Arkadaşlarıyla internette iletişim kurmak istemelerini anlayın — bu onların **sosyalleşme yolu.**\n- **Tek iş yapmayı** öğretin; çoklu görev bir efsanedir.\n- Hangi teknolojiyi ne zaman, nerede, kiminle, ne kadar süreyle kullanacağını belirten **yazılı ortak bir sözleşme** hazırlayın ve düzenli gözden geçirin.",
+   "src": "sunum"
+  },
+  {
+   "id": "k812b",
+   "cat": "yas",
+   "q": "Çocuğuma sosyal medyayı ne zaman tanıtmalıyım?",
+   "alt": [
+    "sosyal medya",
+    "sosyal medya yaşı",
+    "instagram hesabı açabilir mi",
+    "tiktok kullanabilir mi",
+    "çocuğum sosyal medya istiyor",
+    "sosyal medyayı ne sıklıkla kullanabilir",
+    "sosyal medya konusunda ebeveynlere ne öneriliyor",
+    "kaç yaşında sosyal medya"
+   ],
+   "kw": [
+    "sosyal medya",
+    "instagram",
+    "tiktok",
+    "hesap",
+    "arkadaş baskısı",
+    "olgunluk"
+   ],
+   "ages": [
+    "8-12"
+   ],
+   "a": "Sunumun 8-12 yaş bölümüne göre **çocuğunuza sosyal medyayı tanıtma konusunda acele etmeyin.** Önce şunlardan emin olun:\n\n- Sosyal medyayı kullanmak için **arkadaş baskısı** altında değil,\n- Sosyal medyayı kullanacak **yeterli olgunluğa** erişmiş,\n- **Duygusal ve sosyal becerilere** sahip.\n\nSunumda sosyal medya için net bir **günlük süre ya da sıklık** verilmez; genel ölçüt olarak 5-12 yaş için eğlence amaçlı toplam ekran süresinin günde 2 saati geçmemesi, yatak odasında cihaz bulunmaması ve yazılı aile sözleşmesi önerilir.\n\n**Güncel not (Türkiye):** Türkiye'de 2026'da çıkan düzenlemeyle sosyal ağ sağlayıcılarının **15 yaşını doldurmamış çocuklara hizmet sunması yasaklandı.** Uygulama yönetmeliğine göre yaş doğrulaması e-Devlet üzerinden yapılacak, kurallar **1 Kasım 2026'da** yürürlüğe giriyor. Ayrıca platformların çoğu kendi kurallarında da 13 yaş altına hesap açmaya izin vermez.",
+   "src": "sunum",
+   "srcNote": "Güncel yasal düzenleme bilgisi haber kaynaklarından (NTV, Ekim 2026) eklenmiştir."
+  },
+  {
+   "id": "k812c",
+   "cat": "yas",
+   "q": "Çocuğum bilgisayar oyunu oynayabilir mi, hangi oyunları seçmeliyim?",
+   "alt": [
+    "bilgisayar oyunu",
+    "video oyunu",
+    "oyun konsolu",
+    "playstation",
+    "online oyun",
+    "şiddet içeren oyunlar",
+    "hangi oyunlar uygun",
+    "minecraft",
+    "roblox",
+    "oyunlar zararlı mı",
+    "bilgisayar oyunları zararlı mı",
+    "video oyunları zararlı mı"
+   ],
+   "kw": [
+    "bilgisayar oyunu",
+    "video oyun",
+    "oyun",
+    "konsol",
+    "şiddet",
+    "saldırgan",
+    "pegi"
+   ],
+   "ages": [
+    "8-12"
+   ],
+   "a": "Sunuma göre (8-12 yaş):\n\n- **Sosyalleşmeyi destekleyen, eğitici** bilgisayar oyunları arayın.\n- Oyunları mümkün olduğunca **çocuğunuzla birlikte oynamaya** çalışın.\n- **Saldırgan ve şiddet içeren** içeriklerden uzak durun.\n- Oyunlar da ekran süresine dahildir (5-12 yaş: eğlence amaçlı günde en fazla 2 saat); süreyi **seviye ya da bölüm** üzerinden sınırlamak tekno-öfkeyi azaltır.\n\nEk ipucu: Oyunların yaş derecelendirmesine (Avrupa'da **PEGI** etiketleri: 3, 7, 12, 16, 18) ve **Common Sense Media** değerlendirmelerine bakın; oyun içi harcamaları ebeveyn denetimiyle kapatın.",
+   "src": "sunum",
+   "srcNote": "PEGI bilgisi ek bilgidir."
+  },
+  {
+   "id": "k812d",
+   "cat": "yas",
+   "q": "E-kitaplar ve sesli kitaplar gerçek kitapların yerini alabilir mi?",
+   "alt": [
+    "e-kitap",
+    "sesli kitap",
+    "dijital kitap",
+    "kitap uygulaması",
+    "kindle"
+   ],
+   "kw": [
+    "e-kitap",
+    "sesli kitap",
+    "dijital kitap",
+    "kitap"
+   ],
+   "a": "Sunuma göre **e-kitaplar, kitap uygulamaları ve sesli kitaplar** geleneksel kitaplara harika alternatiflerdir. Ancak bu tümüyle **denge** meselesidir: dijital kitaplar **gerçek kitap deneyimlerinin yerini alamaz ve almamalıdır.**\n\nAyrıca işleyen bellek ipuçlarında “gerçek kitaplar okumak hatırlamaya yardımcı olur” vurgusu yapılır.",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "k812e",
+   "cat": "yas",
+   "q": "Çocuğumun internette arkadaşlarıyla iletişim kurması normal mi?",
+   "alt": [
+    "online arkadaş",
+    "mesajlaşma",
+    "whatsapp",
+    "arkadaşlarıyla internette konuşuyor",
+    "çevrimiçi sosyalleşme"
+   ],
+   "kw": [
+    "arkadaş",
+    "iletişim",
+    "mesaj",
+    "sosyalleşme",
+    "çevrimiçi"
+   ],
+   "ages": [
+    "8-12"
+   ],
+   "a": "Evet, sunuma göre bugünün çocuklarının arkadaşlarıyla internette iletişim kurmak istemesini **anlamalıyız** — bu onların **sosyalleşme yolu** (gerçek hayatta bütün günü birlikte geçirseler bile).\n\nYine de düzenli sohbet edin, internetteki yaşamlarına aktif biçimde katılın ve kimlerle iletişim kurduklarını bilin. Cihazlar ortak alanlarda kullanılsın, yatak odasına girmesin.",
+   "src": "sunum"
+  },
+  {
+   "id": "t1",
+   "rel": [
+    "i2",
+    "i1",
+    "a3"
+   ],
+   "cat": "bagimlilik",
+   "q": "Teknoloji bağımlılığının tehlike işaretleri nelerdir?",
+   "alt": [
+    "teknoloji bağımlılığı",
+    "ekran bağımlılığı",
+    "çocuğum bağımlı mı",
+    "tehlike işaretleri",
+    "telefon bağımlılığı",
+    "oyun bağımlılığı",
+    "ne zaman uzmana gitmeli",
+    "bağımlılık belirtileri",
+    "telefonu elinden düşmüyor",
+    "elinden telefonu bırakmıyor",
+    "ekrandan kopamıyor",
+    "sürekli oyun oynuyor",
+    "oğlum sürekli youtube izliyor",
+    "sürekli tablet istiyor",
+    "sürekli ekrana bakıyor",
+    "ekran olmadan duramıyor"
+   ],
+   "kw": [
+    "bağımlılık",
+    "bağımlı",
+    "tehlike",
+    "işaret",
+    "belirti",
+    "uzman"
+   ],
+   "a": "Sunuma göre şunlar **teknoloji bağımlılığına ilişkin olası tehlike işaretleridir** ve bir **uzmana başvurulması önerilir:**\n\n- Teknolojiye kendini kaptırmış halde **çok fazla zaman** geçirmesi\n- Kafasının **sürekli teknolojiyle meşgul** olması\n- **Sosyal durumlarda geri çekilmesi**\n- Aşırı kullanımdan kaynaklanan yetersiz uyku yüzünden **yorgun ve sinirli** olması\n- Daha önce sevdiği **geleneksel aktivitelerden uzaklaşması** ya da keyif almaması\n- Kullanım süresini ebeveyn, öğretmen veya terapistlerden **gizlemesi ya da yalan söylemesi**\n- Aynı tatmin için **gittikçe artan sürelerle** kullanması\n- **Psikolojik sorunlardan kaçmak** için teknoloji kullanması\n- **Okul performansını bozacak** seviyede kullanması",
+   "src": "sunum",
+   "ages": []
+  },
+  {
+   "id": "x1",
+   "cat": "ek",
+   "q": "Dünya Sağlık Örgütü (DSÖ / WHO) ekran süresi için ne öneriyor?",
+   "alt": [
+    "dünya sağlık örgütü",
+    "who önerisi",
+    "dsö ekran süresi",
+    "who screen time",
+    "uluslararası öneriler"
+   ],
+   "kw": [
+    "dsö",
+    "who",
+    "dünya sağlık örgütü",
+    "uluslararası"
+   ],
+   "a": "Dünya Sağlık Örgütü'nün 2019'da yayımladığı 5 yaş altı kılavuzu sunumdaki önerilerle uyumludur:\n\n- **1 yaş altı:** Ekran süresi **önerilmez**; gün içinde yerde oyun dahil çeşitli fiziksel aktiviteler; bir seferde 1 saatten uzun hareketsiz bırakılmamalı.\n- **1 yaş:** Hareketsiz ekran süresi önerilmez.\n- **2 yaş:** Ekran süresi **en fazla 1 saat**, daha azı daha iyi.\n- **3-4 yaş:** Ekran süresi **en fazla 1 saat**, daha azı daha iyi; günde **en az 180 dakika** fiziksel aktivite.\n- Hareketsiz zamanlarda ekran yerine **okuma ve hikâye anlatma** gibi etkinlikler önerilir.\n\nKılavuzun ana mesajı: **“Daha az oturun, daha çok oynayın.”**",
+   "src": "ek",
+   "srcNote": "DSÖ, 24 Nisan 2019 – 5 yaş altı çocuklar için fiziksel aktivite, hareketsiz davranış ve uyku kılavuzu.",
+   "ages": []
+  },
+  {
+   "id": "x2",
+   "cat": "ek",
+   "q": "Amerikan Pediatri Akademisi (AAP) ne öneriyor?",
+   "alt": [
+    "amerikan pediatri akademisi",
+    "aap önerisi",
+    "çocuk doktorları ne diyor",
+    "pediatristler ekran",
+    "görüntülü konuşma bebek"
+   ],
+   "kw": [
+    "aap",
+    "pediatri",
+    "akademi",
+    "doktor",
+    "görüntülü"
+   ],
+   "a": "Amerikan Pediatri Akademisi'nin (AAP) bilinen önerileri sunumla uyumludur:\n\n- **18 ay altı:** Aile büyükleriyle **görüntülü konuşma** dışında ekrandan kaçının.\n- **18-24 ay:** Ekran tanıtılacaksa **yüksek kaliteli** içerik seçin ve **birlikte izleyin.**\n- **2-5 yaş:** Günde **en fazla 1 saat**, kaliteli içerik, mümkünse birlikte.\n- **6 yaş ve üzeri:** Süre ve içerik konusunda **tutarlı sınırlar**; ekran uyku, fiziksel aktivite ve diğer sağlıklı davranışların yerini almamalı.\n- Ailecek **Aile Medya Planı (Family Media Plan)** hazırlayın; yemek ve yatak odası gibi **ekransız zaman ve alanlar** belirleyin.",
+   "src": "ek",
+   "srcNote": "AAP medya kullanım önerileri (2016) ve Family Media Plan.",
+   "ages": []
+  },
+  {
+   "id": "x3",
+   "cat": "ek",
+   "q": "Türkiye'de çocukların sosyal medya kullanımına dair yasal düzenleme var mı?",
+   "alt": [
+    "türkiye sosyal medya yasası",
+    "15 yaş sınırı",
+    "sosyal medya yasağı",
+    "e-devlet yaş doğrulama",
+    "sosyal medya kanunu",
+    "çocuklara sosyal medya yasak mı"
+   ],
+   "kw": [
+    "yasa",
+    "kanun",
+    "düzenleme",
+    "yönetmelik",
+    "15 yaş",
+    "e-devlet",
+    "türkiye"
+   ],
+   "a": "Evet. Haberlere göre (Ekim 2026 itibarıyla):\n\n- **Mayıs 2026**'da yürürlüğe giren kanun düzenlemesiyle **15 yaş altındaki çocukların sosyal ağlarda hesap açması yasaklandı**; platformlara yaş doğrulama zorunluluğu getirildi. Oyun sağlayıcılara da yaş derecelendirmesi ve ebeveynlere ekran süresi/harcama denetim araçları sunma yükümlülüğü getirildi.\n- **10 Ekim 2026** tarihli Resmî Gazete'de yayımlanan uygulama yönetmeliğine göre yaş doğrulaması **e-Devlet** üzerinden yapılacak; yaşı 15'in altında çıkan mevcut hesaplar kapatılacak.\n- **15 yaşını dolduranlar** için hesaplar varsayılan olarak gizli olacak; canlı yayın ve kişiselleştirilmiş reklam yasak, sonsuz kaydırma yok; ebeveynler süre sınırlayıp ücretli işlemleri denetleyebilecek.\n- Yönetmelik **1 Kasım 2026**'da yürürlüğe giriyor; mevcut hesaplar için yaş doğrulamasında son tarih **31 Mart 2027**.\n\nYasal ayrıntılar değişebileceği için güncel resmi kaynakları takip etmenizi öneririm.",
+   "src": "ek",
+   "srcNote": "NTV haberleri (Mayıs ve Ekim 2026).",
+   "ages": []
+  },
+  {
+   "id": "x4",
+   "cat": "ek",
+   "q": "Ekran ve mavi ışık uykuyu neden bozar?",
+   "alt": [
+    "mavi ışık",
+    "melatonin",
+    "ekran ışığı uyku",
+    "gece modu"
+   ],
+   "kw": [
+    "mavi ışık",
+    "melatonin",
+    "ışık"
+   ],
+   "a": "Sunum, uykudan önceki 90 dakikada ekrandan kaçınılmasını ve bildirimlerin uyku döngüsünü bozabileceğini vurgular.\n\nEk bilgi: Ekranlardan yayılan parlak (özellikle mavi dalga boyundaki) ışık, vücudun uyku hormonu **melatonin** salgısını baskılayarak uykuya dalmayı geciktirebilir. Ayrıca heyecan verici içerik beyni uyarır. Gece modu ışığı azaltsa da içerik uyarıcılığını ortadan kaldırmaz; en etkili yol yatmadan önce ekranı **tamamen bırakmaktır.**",
+   "src": "ek",
+   "srcNote": "Uyku hijyeni ile ilgili genel bilimsel bilgi.",
+   "ages": []
+  },
+  {
+   "id": "x5",
+   "cat": "ek",
+   "q": "Siber zorbalık nedir, çocuğumu nasıl korurum?",
+   "alt": [
+    "siber zorbalık",
+    "cyberbullying",
+    "internette zorbalık",
+    "çocuğuma internette kötü davranıyorlar",
+    "online zorbalık",
+    "çocuğum siber zorbalığa uğradı",
+    "internette zorbalığa uğruyor",
+    "ergen siber zorbalık"
+   ],
+   "kw": [
+    "siber",
+    "zorbalık",
+    "taciz",
+    "cyberbullying"
+   ],
+   "a": "Sunumun 8-12 yaş önerileri (düzenli sohbet, internetteki yaşama aktif katılım, ortak alanlarda kullanım) siber zorbalığa karşı da temel korumadır.\n\nEk bilgi — **siber zorbalık**, dijital ortamlarda (mesaj, oyun, sosyal medya) birine tekrar eden şekilde zarar verme, aşağılama ya da dışlamadır. Yapılabilecekler:\n- Çocuğunuza böyle bir durumda **size anlatmasının cezalandırılmayacağını** söyleyin.\n- Mesajlara karşılık vermemesini, **ekran görüntüsü alıp** saklamasını öğretin.\n- Kişiyi **engelleyin ve platforma bildirin**; gerekirse okulla iletişime geçin.\n- Ciddi durumlarda yasal yollara başvurulabilir.\n- Uyku, iştah, okul isteksizliği gibi davranış değişikliklerini takip edin.",
+   "src": "ek",
+   "srcNote": "Çocukların çevrimiçi güvenliği konusundaki genel öneriler.",
+   "ages": []
+  },
+  {
+   "id": "x6",
+   "cat": "ek",
+   "q": "Çocuğuma ilk akıllı telefonu ne zaman almalıyım?",
+   "alt": [
+    "akıllı telefon yaşı",
+    "ilk telefon",
+    "kaç yaşında telefon",
+    "çocuğuma telefon almalı mıyım",
+    "telefon ne zaman alınmalı"
+   ],
+   "kw": [
+    "akıllı telefon",
+    "ilk telefon",
+    "telefon almak",
+    "kaç yaşında"
+   ],
+   "a": "Sunumda akıllı telefon için kesin bir yaş verilmez; ancak 8-12 yaş önerileri yol gösterir: **acele etmeyin**, çocuğun **olgunluğuna, duygusal ve sosyal becerilerine** ve **arkadaş baskısı** olup olmadığına bakın.\n\nKarar verirken yardımcı sorular:\n- Telefon **neden** gerekli (iletişim mi, eğlence mi)? İhtiyaç sadece iletişimse basit bir telefon ya da akıllı saat yeterli olabilir.\n- Kurallara uyabiliyor, süreyi kendisi sınırlayabiliyor mu?\n- **Yazılı aile sözleşmesi** (ne zaman, nerede, ne kadar, kiminle) hazır mı?\n- Ebeveyn denetimi kuruldu mu, telefon gece **yatak odası dışında** mı kalacak?\n\nTürkiye'de 15 yaş altına sosyal medya hesabı açılmasının yasaklandığını da unutmayın.",
+   "src": "ek",
+   "srcNote": "Sunumdaki ilkelerden türetilmiş öneri.",
+   "ages": []
+  },
+  {
+   "id": "x7",
+   "rel": [
+    "x9",
+    "x10",
+    "x13"
+   ],
+   "cat": "ergen",
+   "q": "13 yaş ve üstü (ergen) çocuklar için teknoloji ve ekran önerileri nelerdir?",
+   "alt": [
+    "ergen",
+    "ergenlik",
+    "13 yaş",
+    "13 yaş ve üstü",
+    "13 yaş üstü çocuklar",
+    "14 yaşındaki çocuğum",
+    "15 yaş",
+    "16 yaş",
+    "17 yaş",
+    "lise",
+    "lise öğrencisi",
+    "genç",
+    "teenager",
+    "12 yaş üstü",
+    "ergenlik döneminde teknoloji",
+    "ergen çocuğum için öneriler",
+    "ergenler ne kadar ekran kullanmalı",
+    "13 yaşındaki çocuk ne yapmalı"
+   ],
+   "kw": [
+    "ergen",
+    "ergenlik",
+    "lise",
+    "genç",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunumdaki yaş önerileri 0-12 yaşı kapsar; 13 yaş ve üstü için ayrı bir **saat sınırı verilmez.** Ancak sunumun 8-12 yaş bölümündeki yaklaşım bu yaşta da yol göstericidir: **evrensel bir süre sınırından çok, ekran zamanının sağlıklı olmasına odaklanın; nihai hedef otokontroldür.** Bu yaşta uygulanabilecek ilkeler:\n\n- Uyku: **8-10 saat** (sunumdaki tablo); yatmadan önceki **90 dakika** ekran yok, cihaz yatak odasında olmasın.\n- **Yazılı aile sözleşmesi** ve düzenli gözden geçirme.\n- **Tek iş yapma** ve odaklanma; bildirimleri kapatma.\n- **Tehlike işaretlerini** takip etme (gizleme, uyku bozukluğu, okul başarısında düşüş).\n- Nihai hedef: **otokontrol.**\n\nEk bilgi: Bu yaşta tek bir süre sınırı yerine sabit ekransız zamanlar (yemek, ders, uyku) ve içerik/uygulama konusunda açık iletişim önerilir. Türkiye'de 15 yaş altına sosyal medya hesabı açılması yasaklanmıştır.",
+   "src": "ek",
+   "srcNote": "Sunum ilkelerinin ergenlik dönemine uyarlanması."
+  },
+  {
+   "id": "x8",
+   "cat": "ek",
+   "q": "Yapay zekâ sohbet botlarını çocuklar kullanabilir mi?",
+   "alt": [
+    "yapay zeka",
+    "chatgpt",
+    "yapay zeka çocuk",
+    "ödevde yapay zeka",
+    "ai"
+   ],
+   "kw": [
+    "yapay zeka",
+    "yapay zekâ",
+    "chatgpt",
+    "ai",
+    "bot"
+   ],
+   "a": "Sunumda yapay zekâ ayrıca ele alınmaz; ancak sunumdaki ilkeler doğrudan uygulanabilir:\n\n- **Birlikte kullanın** ve ne yaptığıyla ilgilenin (birlikte izlemenin faydası).\n- **Tüketici değil üretici** olsun: hazır cevap almak yerine fikir geliştirmek, sorgulamak için kullansın.\n- **Organik aramalar** ve dijital demans uyarısı: her şeyi araca sormak yerine düşünmeye ve hatırlamaya çalışsın.\n- Kişisel bilgilerini paylaşmamasını öğretin; yaş sınırlarını ve platform kurallarını kontrol edin.\n- Kullanımı **aile medya planına** ekleyin.",
+   "src": "ek",
+   "srcNote": "Sunum ilkelerinin yeni teknolojilere uyarlanması.",
+   "ages": []
+  },
+  {
+   "id": "x9",
+   "rel": [
+    "t1",
+    "x13",
+    "x14"
+   ],
+   "cat": "ergen",
+   "q": "Ergen çocuğum telefonu elinden bırakmıyor, ne yapmalıyım?",
+   "alt": [
+    "ergen çocuğum telefonu bırakmıyor",
+    "13 yaşındaki çocuğum sürekli telefonda",
+    "14 yaşındaki oğlum günde 5 saat telefonda",
+    "genç sürekli ekranda",
+    "ergen telefon bağımlılığı",
+    "lise öğrencisi sürekli telefonla",
+    "ergen çocuğum ekrandan kopamıyor",
+    "telefon kullanımını nasıl azaltırım ergen",
+    "ergen sürekli youtube izliyor",
+    "lisedeki kızım sürekli video izliyor"
+   ],
+   "kw": [
+    "ergen",
+    "telefon",
+    "bırakmıyor",
+    "sürekli",
+    "azaltmak",
+    "genç"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunum ergenler için ayrı bir süre vermese de ilkeleri bu yaşta da geçerlidir:\n\n- **Önce tehlike işaretlerine bakın:** Uyku bozuluyor mu, okul performansı düşüyor mu, arkadaşlarından ve sevdiği etkinliklerden uzaklaşıyor mu, süreyi gizliyor mu? Bunlar varsa sunum **bir uzmana başvurmayı** önerir.\n- **Yasak yerine birlikte kural koyun:** Telefonun ne zaman, nerede, ne kadar ve kiminle kullanılacağını içeren **yazılı bir sözleşme** hazırlayın ve düzenli gözden geçirin. Ergenler kendi koydukları kurala daha kolay uyar.\n- **Teknolojisiz zaman ve alanlar:** Yemek masası, ders saati ve **yatak odası** telefonsuz; yatmadan önceki **90 dakika** ekran yok.\n- **Süreye değil amaca odaklanın:** Ne yaptığını konuşun (sohbet, oyun, ders, video). İçerik de süre kadar önemlidir.\n- **Rol model olun:** Sizin telefon kullanımınız da izlenir ve taklit edilir.\n- **Yerine ne koyacağını planlayın:** Spor, müzik, arkadaşlarla yüz yüze buluşma, yeni bir dil ya da enstrüman.\n\nAmaç ergenin **kendi kendini düzenleyebilmesidir (otokontrol).** Telefon ayarlarındaki ekran süresi raporları bu konuda birlikte konuşmak için iyi bir başlangıçtır.",
+   "src": "ek",
+   "srcNote": "Sunumdaki 8-12 yaş, tehlike işaretleri ve teknolojisiz alan ilkelerinin 13+ yaşa uyarlanması."
+  },
+  {
+   "id": "x10",
+   "rel": [
+    "u1",
+    "u2",
+    "u3"
+   ],
+   "cat": "ergen",
+   "q": "Ergen çocuğum geç yatıyor, gece telefonla uyumuyor. Ne yapmalıyım?",
+   "alt": [
+    "13 yaşındaki çocuğum geç yatıyor",
+    "ergen uyku",
+    "ergen kaç saat uyumalı",
+    "14 yaşındaki çocuğum kaç saat uyumalı",
+    "gece geç saate kadar telefonda",
+    "ergen geceleri uyumuyor",
+    "genç uyku düzeni",
+    "lise öğrencisi uykusuz"
+   ],
+   "kw": [
+    "ergen",
+    "uyku",
+    "gece",
+    "geç yatmak",
+    "uyumuyor",
+    "uykusuz"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunumdaki uyku tablosuna göre **8-12 yaş ve ergenler 8-10 saat** uyumalıdır. Uyku; bellek pekiştirme, konsantrasyon, dürtü kontrolü ve bağışıklık için hayati önemdedir.\n\nSunumdaki öneriler bu yaşta da geçerlidir:\n- **Yatmadan önceki 90 dakika** ekran kullanmayın; ekran uykuya dalmayı geciktirir.\n- **Yatak odası teknolojisiz** olsun: uyarı ve bildirimler uyku döngüsünü bozar.\n- Telefonu gece **odanın dışında, ortak alanda şarj edin**; alarm için ayrı bir saat kullanılabilir.\n- Yatmadan önce hızlı, heyecanlı oyun ve videolardan kaçının; bunlar beyni aşırı uyarır.\n\nEk bilgi: Ergenlikte biyolojik saat doğal olarak ileri kayar (daha geç uykusu gelir). Bu yüzden akşam ekranı kısıtlamak ve hafta içi/hafta sonu yatış saatlerini birbirine yakın tutmak daha da önemlidir.",
+   "src": "sunum",
+   "srcNote": "Uyku süreleri ve 90 dakika kuralı sunumdan; ergenlikteki uyku saati kayması ek bilgidir."
+  },
+  {
+   "id": "x11",
+   "rel": [
+    "x3",
+    "k812b",
+    "x13"
+   ],
+   "cat": "ergen",
+   "q": "15 yaş ve üstü çocuklar sosyal medyayı nasıl kullanmalı?",
+   "alt": [
+    "15 yaşındaki çocuğum instagram",
+    "15 yaşındaki kızım sosyal medya kullanabilir mi",
+    "16 yaşındaki oğlum tiktok",
+    "ergenler için sosyal medya",
+    "ergen sosyal medya",
+    "lise öğrencisi sosyal medya",
+    "15 yaşından sonra sosyal medya",
+    "ergen çocuğum sosyal medyada çok vakit geçiriyor"
+   ],
+   "kw": [
+    "ergen",
+    "sosyal medya",
+    "instagram",
+    "tiktok",
+    "15 yaş",
+    "16",
+    "17"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunuma göre sosyal medyaya geçiş için ölçüt yaş değil **hazır olma**dır: çocuğun **arkadaş baskısı** altında olmaması, **yeterli olgunluğa** ve **duygusal-sosyal becerilere** sahip olması.\n\n**Türkiye'deki düzenleme (Ekim 2026 itibarıyla):**\n- **15 yaş altı** sosyal medya hesabı açamaz; yaş doğrulaması e-Devlet üzerinden yapılacak.\n- **15 yaşını dolduranlar** için hesaplar varsayılan olarak **gizli** olacak; canlı yayın ve kişiselleştirilmiş reklam yasak, sonsuz kaydırma yok, yalnızca takip edilen hesaplardan mesaj alınabilecek.\n- **Ebeveynler** hesap ayarlarını denetleyebilecek, **kullanım süresini sınırlayabilecek** ve ücretli işlemleri onaylayabilecek. Yönetmelik **1 Kasım 2026**'da yürürlüğe giriyor.\n\n**Sunum ilkelerinden aile için öneriler:**\n- Sosyal medyanın da yer aldığı **yazılı bir aile sözleşmesi** hazırlayın (ne zaman, nerede, ne kadar, kiminle).\n- İnternetteki yaşamıyla **ilgilenin ve düzenli konuşun**; arkadaşlarıyla çevrimiçi iletişim bu yaşta onun **sosyalleşme yoludur.**\n- Yatak odası ve gece saatleri telefonsuz olsun; bildirimleri kapatın.\n- Paylaşım, mahremiyet, siber zorbalık ve sağlıksız beden imajı içerikleri hakkında konuşun.",
+   "src": "ek",
+   "srcNote": "Hazır olma ölçütleri sunumdan; yasal bilgiler NTV haberlerinden (Mayıs ve Ekim 2026)."
+  },
+  {
+   "id": "x12",
+   "rel": [
+    "t1",
+    "k812c",
+    "x9"
+   ],
+   "cat": "ergen",
+   "q": "Ergen çocuğum çok oyun oynuyor, oyun bağımlısı mı?",
+   "alt": [
+    "16 yaşındaki oğlum oyun bağımlısı mı",
+    "lise öğrencisi oğlum oyun oynuyor",
+    "ergen oyun bağımlılığı",
+    "14 yaşındaki çocuğum bağımlı mı",
+    "13 yaşındaki çocuğum bütün gün oyun oynuyor",
+    "ergen bilgisayar oyunu",
+    "genç oyun oynamayı bırakmıyor"
+   ],
+   "kw": [
+    "ergen",
+    "oyun",
+    "bağımlı",
+    "bağımlılık",
+    "konsol",
+    "bilgisayar oyunu"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Çok oyun oynamak tek başına bağımlılık anlamına gelmez. Sunumdaki **tehlike işaretlerine** bakın. Bunlar varsa bir **uzmana başvurulması önerilir:**\n\n- Aklının **sürekli** oyunda olması, oynamadığında huzursuzlanması\n- Aynı tatmin için **giderek daha uzun** oynaması\n- Süreyi **gizlemesi ya da yalan söylemesi**\n- **Uykusunun** bozulması, yorgun ve sinirli olması\n- **Okul performansının** düşmesi\n- Arkadaşlarından ve **eskiden sevdiği etkinliklerden** uzaklaşması\n- Sorunlarından **kaçmak** için oynaması\n\n**Ne yapabilirsiniz?**\n- Süreyi saatle değil **seviye ya da maç sayısıyla** sınırlayın (sunumdaki “süreye değil miktara odaklanın” ilkesi); bu tekno-öfkeyi azaltır.\n- Oyunun **yaş derecelendirmesine** (PEGI 16/18) bakın; şiddet içeren içerikten uzak durun.\n- Oyunları zaman zaman **birlikte oynayın** ya da onu izleyin; ne oynadığıyla ilgilenin.\n- Oyun içi harcamaları ebeveyn denetimiyle kapatın.\n- Oyunu cezalandırma ya da ödül aracı yapmayın; kuralları **yazılı sözleşmeye** bağlayın.",
+   "src": "sunum",
+   "srcNote": "Tehlike işaretleri ve ilkeler sunumdan; PEGI bilgisi ek bilgidir."
+  },
+  {
+   "id": "x13",
+   "rel": [
+    "i2",
+    "x9",
+    "i1"
+   ],
+   "cat": "ergen",
+   "q": "Ergen çocuğumla teknoloji kurallarını nasıl belirlerim? Telefonunu kontrol etmeli miyim?",
+   "alt": [
+    "13 yaşında çocuğum için kurallar",
+    "ergen telefon kuralları",
+    "ergen çocuğumun telefonunu kontrol etmeli miyim",
+    "ergenin mahremiyeti",
+    "ergen çocuğa güvenmek",
+    "telefonunu karıştırmalı mıyım",
+    "ergen ebeveyn denetimi",
+    "ergenle ekran sözleşmesi",
+    "ergen çocuğumla iletişim",
+    "ergenle nasıl konuşmalıyım",
+    "ergen çocuğum benimle konuşmuyor"
+   ],
+   "kw": [
+    "ergen",
+    "kural",
+    "kontrol",
+    "mahremiyet",
+    "güven",
+    "denetim",
+    "sözleşme"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunumun 8-12 yaş önerileri bu yaşta da temel yol haritasıdır: **düzenli sohbet, internetteki yaşamına aktif katılım ve yazılı ortak sözleşme.** Nihai hedef çocuğun **otokontrol** kazanmasıdır.\n\n**Kuralları birlikte belirleyin**\n- Hangi teknolojiyi **ne zaman, nerede, kiminle ve ne kadar** kullanacağını yazılı hale getirin.\n- Telefonsuz zaman ve alanları netleştirin: yemek, ders, yatak odası, yatmadan önceki 90 dakika.\n- Kurallara uyulmazsa ne olacağını **önceden** ve birlikte kararlaştırın.\n- Sözleşmeyi yaşı ve ilgileri değiştikçe güncelleyin.\n\n**Denetim ve güven dengesi**\n- Sunuma göre ebeveyn denetimi **kurulmalı ama tek başına yeterli değildir**; asıl koruma yakın ilişkidir.\n- Ergenlikte gizli takip yerine **açık ve şeffaf** denetim tercih edin: neyi neden denetlediğinizi söyleyin.\n- Yaşı büyüdükçe denetimi azaltıp sorumluluğu artırın.\n- Bir sorun yaşadığında size **cezalandırılmadan anlatabileceğini** bilsin.\n- Kendi telefon kullanımınızla **örnek olun.**",
+   "src": "ek",
+   "srcNote": "Sunumdaki 8-12 yaş ve genel ipuçlarının ergenlik dönemine uyarlanması."
+  },
+  {
+   "id": "x14",
+   "rel": [
+    "r7",
+    "y7b",
+    "x9"
+   ],
+   "cat": "ergen",
+   "q": "Ergen çocuğumun ders çalışırken telefonla dikkati dağılıyor. Ne yapabilirim?",
+   "alt": [
+    "ergen çocuğum ödev yaparken telefonla uğraşıyor",
+    "ders çalışırken telefon",
+    "lise öğrencisi ders çalışırken telefona bakıyor",
+    "ergen odaklanamıyor",
+    "ders çalışırken bildirimler",
+    "sınava çalışırken telefon"
+   ],
+   "kw": [
+    "ergen",
+    "ders",
+    "ödev",
+    "odak",
+    "dikkat",
+    "bildirim",
+    "çalışmak"
+   ],
+   "ages": [
+    "12+"
+   ],
+   "a": "Sunuma göre **aynı anda birden fazla iş yapmak bir efsanedir**; kimse buna gerçekten sahip değildir. Çocuğa **tek iş yapmayı** ve **dikkatinin etrafında bir kale kurmayı** öğretmek gerekir.\n\nPratik öneriler:\n- Ders çalışırken telefon **başka bir odada** ya da sessizde ve görüş alanı dışında dursun.\n- **Bildirimleri kapatın** veya “odaklanma / rahatsız etme” modunu kullanın.\n- Kısa ve net çalışma blokları (ör. 25-45 dakika) ve aralarda ekransız molalar planlayın; molada hareket edin.\n- **Organik arama** alışkanlığı: her bilgiyi hemen aramak yerine önce hatırlamaya çalışsın (sunumdaki dijital demans uyarısı).\n- Ekran başında uzun süre çalışıyorsa **20-20-20 kuralını** ve doğru duruşu hatırlatın.",
+   "src": "sunum",
+   "srcNote": "Tek iş, dikkat kalesi ve organik arama ilkeleri sunumdan; çalışma blokları ek öneridir."
+  },
+  {
+   "id": "s1",
+   "cat": "giris",
+   "q": "Merhaba",
+   "alt": [
+    "merhaba",
+    "selam",
+    "selamlar",
+    "iyi günler",
+    "günaydın",
+    "hey"
+   ],
+   "kw": [
+    "merhaba",
+    "selam"
+   ],
+   "a": "Merhaba! Ben **Teknolojinin Bilinçli Kullanımı** sunumunun soru-cevap asistanıyım. Ekran süresi, yedi yapıtaşı, uyku, tekno-öfke nöbetleri, yaşa göre öneriler ve daha fazlası hakkında sorabilirsiniz. Soldaki konulardan birini de seçebilirsiniz.",
+   "src": "sunum",
+   "small": true,
+   "ages": []
+  },
+  {
+   "id": "s2",
+   "cat": "giris",
+   "q": "Teşekkür ederim",
+   "alt": [
+    "teşekkürler",
+    "teşekkür ederim",
+    "sağ ol",
+    "sağol",
+    "eyvallah",
+    "çok teşekkürler"
+   ],
+   "kw": [
+    "teşekkür",
+    "sağol"
+   ],
+   "a": "Rica ederim! Başka bir sorunuz olursa buradayım. Sunumun kapanış mesajıyla: **Katılımınız ve ilginiz için teşekkür ederim.**",
+   "src": "sunum",
+   "small": true,
+   "ages": []
+  },
+  {
+   "id": "s3",
+   "cat": "giris",
+   "q": "Sen kimsin, nasıl çalışıyorsun?",
+   "alt": [
+    "sen kimsin",
+    "nasıl çalışıyorsun",
+    "bu uygulama nedir",
+    "internet gerekiyor mu",
+    "yapay zeka mısın"
+   ],
+   "kw": [
+    "kimsin",
+    "uygulama",
+    "çalışıyorsun"
+   ],
+   "a": "Ben sunumun içeriğinden hazırlanmış bir **soru-cevap asistanıyım.** Sorunuzu yazdığınızda yerleşik bilgi bankasında anında arama yaparım; **internet, Python ya da yapay zekâ modeli gerekmez**, her şey bilgisayarınızda çalışır. Cevapların çoğu doğrudan sunumdan, bir kısmı ise sunumu destekleyen güvenilir kaynaklardan (DSÖ, AAP vb.) alınmıştır ve bu durum cevabın altında belirtilir.",
+   "src": "sunum",
+   "small": true,
+   "ages": []
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Sunuma göre 0-2 yaş arası çocuklar için ekran başında geçirilen süre önerisi nedir?",
+   "o": [
+    "Günde 1 saat",
+    "Hiç önerilmez",
+    "Günde 30 dakika",
+    "Hafta sonları 2 saat"
+   ],
+   "c": 1,
+   "e": "0-2 yaş için ekran başında zaman geçirmek hiç önerilmez. Gerçekten kullanılacaksa günde en fazla 10-15 dakika, birlikte."
+  },
+  {
+   "q": "2-5 yaş arası çocuklar için günlük ekran süresi üst sınırı kaçtır?",
+   "o": [
+    "30 dakika",
+    "1 saat",
+    "2 saat",
+    "3 saat"
+   ],
+   "c": 1,
+   "e": "2-5 yaş için günde 1 saatten fazla ekran önerilmez."
+  },
+  {
+   "q": "5-12 yaş için eğlence amaçlı günlük ekran süresi en fazla ne kadar olmalıdır?",
+   "o": [
+    "1 saat",
+    "2 saat",
+    "3 saat",
+    "Sınır yoktur"
+   ],
+   "c": 1,
+   "e": "5-12 yaş tablosuna göre ekran başında günde 2 saatten fazla geçirilmemelidir."
+  },
+  {
+   "q": "Uyku vaktinden önce kaç dakika ekrandan kaçınılmalıdır?",
+   "o": [
+    "15 dakika",
+    "30 dakika",
+    "60 dakika",
+    "90 dakika"
+   ],
+   "c": 3,
+   "e": "Uykudan önceki 90 dakika içinde ekran kullanmak uykuya dalmayı geciktirir."
+  },
+  {
+   "q": "Bir çocuğun nöral yollarının yüzde 80'i hangi yaşa kadar oluşur?",
+   "o": [
+    "1 yaş",
+    "3 yaş",
+    "6 yaş",
+    "12 yaş"
+   ],
+   "c": 1,
+   "e": "Nöral yolların %80'i çocuk üç yaşına geldiğinde oluşmuş olur."
+  },
+  {
+   "q": "Sunuma göre her saniyede kaç nöral bağlantı kurulur?",
+   "o": [
+    "70",
+    "700",
+    "7.000",
+    "70.000"
+   ],
+   "c": 1,
+   "e": "Her bir saniyede 700 nöral bağlantı kurulur."
+  },
+  {
+   "q": "Bebeklerin ve çocukların ebeveynlerini taklit etmesini sağlayan yapı nedir?",
+   "o": [
+    "Görsel korteks",
+    "Ayna nöronlar",
+    "Vestibüler sistem",
+    "Prefrontal korteks"
+   ],
+   "c": 1,
+   "e": "Ayna nöronlar sayesinde çocuklar anne-babalarının yaptığı her şeyi taklit eder."
+  },
+  {
+   "q": "Aşağıdakilerden hangisi yedi yapıtaşından biri DEĞİLDİR?",
+   "o": [
+    "Uyku",
+    "Beslenme",
+    "Kodlama",
+    "Yürütücü işlev becerileri"
+   ],
+   "c": 2,
+   "e": "Yedi yapıtaşı: Bağlar ve ilişkiler, dil, uyku, oyun, fiziksel hareket, beslenme, yürütücü işlev becerileri."
+  },
+  {
+   "q": "Yeni doğan bebeklerin uyanıkken insanların yüzlerine bakmasına ne ad verilir?",
+   "o": [
+    "Göz izleme",
+    "Yüz haritası çıkarmak",
+    "Aktarma noksanlığı",
+    "Akış durumu"
+   ],
+   "c": 1,
+   "e": "Buna yüz haritası çıkarmak denir; beslenme saati bunun için çok önemli bir fırsattır."
+  },
+  {
+   "q": "Griffin Longley'e göre televizyonun sürekli açık olduğu evlerde ev halkı günde toplam kaç kelime konuşur?",
+   "o": [
+    "500",
+    "2.000",
+    "6.000",
+    "10.000"
+   ],
+   "c": 0,
+   "e": "Günde iki saat ekran açık evlerde 6.000 kelime, sürekli açık olanlarda yalnızca 500 kelime."
+  },
+  {
+   "q": "Sunumda arka planda açık televizyon neye benzetilir?",
+   "o": [
+    "Gürültü kirliliğine",
+    "Pasif içiciliğe",
+    "Fast food'a",
+    "Şekere"
+   ],
+   "c": 1,
+   "e": "Ortamdaki sigara dumanının pasif içiciliğe yol açması gibi, ortamdaki televizyon da gelişimi olumsuz etkileyebilir."
+  },
+  {
+   "q": "Beynimizdeki görsel korteks işitme korteksinden kaç kat büyüktür?",
+   "o": [
+    "2 kat",
+    "3 kat",
+    "5 kat",
+    "10 kat"
+   ],
+   "c": 2,
+   "e": "Görsel korteks işitme korteksinden beş kat daha büyüktür."
+  },
+  {
+   "q": "Otuz aylığa kadar çocukların bir şeyi ekrandan öğrenmesi canlı görerek öğrenmeye göre ne kadar sürer?",
+   "o": [
+    "Aynı süre",
+    "Yarı süre",
+    "İki kat uzun",
+    "Beş kat uzun"
+   ],
+   "c": 2,
+   "e": "Ekrandan öğrenmek iki kat uzun sürer; buna aktarma noksanlığı denir."
+  },
+  {
+   "q": "Beyin yapısının yüzde kaçı ilk iki yılda oluşur?",
+   "o": [
+    "%25",
+    "%50",
+    "%85",
+    "%100"
+   ],
+   "c": 2,
+   "e": "Beyin yapısının yüzde seksen beşi ilk iki yılda oluşur."
+  },
+  {
+   "q": "Warren Buckleitner teknolojiyi neye benzetir?",
+   "o": [
+    "Ateşe",
+    "Gübreye",
+    "Suya",
+    "İlaca"
+   ],
+   "c": 1,
+   "e": "“Teknoloji gübre gibi. Doğru zamanda azıcık kullanırsanız bitki serpilir; çok fazla ya da yanlış türde kullanırsanız bitkiyi kurutursunuz.”"
+  },
+  {
+   "q": "Aşağıdakilerden hangisi tekno-öfke nöbetlerinin sunumda sayılan sebeplerinden biridir?",
+   "o": [
+    "Dopamin krizleri",
+    "Vitamin eksikliği",
+    "Fazla uyku",
+    "Kardeş kıskançlığı"
+   ],
+   "c": 0,
+   "e": "Sebepler: akışın kesintiye uğraması, dopamin krizleri ve dil becerisi noksanlıkları."
+  },
+  {
+   "q": "Tekno-öfke nöbeti sırasında aşağıdakilerden hangisinden kaçınılmalıdır?",
+   "o": [
+    "Taleplerini saygıyla dinlemek",
+    "Güven ve rahatlık sunmak",
+    "“Evet” ya da “belki” demek",
+    "Duyguları ifade etmek"
+   ],
+   "c": 2,
+   "e": "“Evet” ya da “belki” demekten kaçının ve rahatsızlık hissettiğiniz için taleplerine boyun eğmeyin."
+  },
+  {
+   "q": "Tekno-öfkeden kaçınma ipuçlarına göre neye odaklanılmalıdır?",
+   "o": [
+    "Süreye değil miktara",
+    "Miktara değil süreye",
+    "Sadece içeriğe",
+    "Sadece ödüle"
+   ],
+   "c": 0,
+   "e": "Süreye değil miktara odaklanın (ör. bölüm sayısı, oyun seviyesi)."
+  },
+  {
+   "q": "1-5 yaş çocuklar için günlük fiziksel aktivite önerisi nedir?",
+   "o": [
+    "30 dakika",
+    "1 saat",
+    "3 saat, güne yayılmış",
+    "5 saat"
+   ],
+   "c": 2,
+   "e": "Günde üç saat fiziksel aktivite (hafif, orta ve güçlü) bütün güne yayılmalı."
+  },
+  {
+   "q": "5-12 yaş çocuklar için önerilen günlük orta-güçlü fiziksel aktivite en az ne kadardır?",
+   "o": [
+    "15 dakika",
+    "30 dakika",
+    "1 saat",
+    "4 saat"
+   ],
+   "c": 2,
+   "e": "Her gün en az bir saat orta ile güçlü arası yoğun fiziksel aktivite."
+  },
+  {
+   "q": "0-5 yaş çocuklar tek seferde en fazla ne kadar süre hareketsiz/kısıtlı kalmalıdır (uyku hariç)?",
+   "o": [
+    "15 dakika",
+    "30 dakika",
+    "1 saat",
+    "2 saat"
+   ],
+   "c": 2,
+   "e": "0-5 yaş çocuklar tek seferde bir saatten uzun kısıtlı ya da hareketsiz kalmamalıdır."
+  },
+  {
+   "q": "Sunumdaki uyku tablosuna göre okul öncesi (3-5 yaş) çocuklar kaç saat uyumalıdır?",
+   "o": [
+    "7-9 saat",
+    "8-10 saat",
+    "10-13 saat",
+    "14-17 saat"
+   ],
+   "c": 2,
+   "e": "Okul öncesi (3-5 yaş) için 10-13 saat uyku önerilir."
+  },
+  {
+   "q": "Sunuma göre yeni doğanlar (0-2 ay) için gereken uyku süresi nedir?",
+   "o": [
+    "10-13 saat",
+    "12-15 saat",
+    "14-17 saat",
+    "18-20 saat"
+   ],
+   "c": 2,
+   "e": "Yeni doğanlar için 14-17 saat."
+  },
+  {
+   "q": "Yürütücü işlev becerileri beynin hangi bölgesinde gelişir?",
+   "o": [
+    "Beyincik",
+    "Prefrontal korteks",
+    "Görsel korteks",
+    "Beyin sapı"
+   ],
+   "c": 1,
+   "e": "Yürütücü işlev becerileri beynin en son oluşan kısmı olan prefrontal kortekste (beynin CEO'su) gelişir."
+  },
+  {
+   "q": "Sallanma, yuvarlanma gibi fiziksel dönüm noktalarını yaşamayan çocuklarda hangi sistem az gelişebilir?",
+   "o": [
+    "Sindirim sistemi",
+    "Vestibüler sistem",
+    "Bağışıklık sistemi",
+    "Dolaşım sistemi"
+   ],
+   "c": 1,
+   "e": "Vestibüler (denge) sistemi az gelişen çocukların sınıfta oturup dikkat vermesi neredeyse imkânsızdır."
+  },
+  {
+   "q": "Medya Yönetim Planı hangi soruları yanıtlamalıdır?",
+   "o": [
+    "Sadece ne kadar",
+    "Neden, ne zaman, nerede, ne kadar, kiminle",
+    "Sadece hangi uygulama",
+    "Sadece kaç yaşında"
+   ],
+   "c": 1,
+   "e": "Plan; çocukların teknolojiyi neden, ne zaman, nerede, ne kadar ve kiminle kullanacağını içerir."
+  },
+  {
+   "q": "Sunuma göre ebeveyn denetimi kurmak için doğru ifade hangisidir?",
+   "o": [
+    "Güvenliği tamamen garanti eder",
+    "Gereksizdir",
+    "Kurulmalı ama tek başına güvenliği garanti etmez",
+    "Sadece 15 yaş üstüne kurulur"
+   ],
+   "c": 2,
+   "e": "Tüm cihazlarda ebeveyn denetimi kurun ama tek başına internet güvenliğini garanti etmediğini unutmayın; aktif gözlem şart."
+  },
+  {
+   "q": "Sunuma göre teknolojisiz tutulması gereken alanlardan biri hangisidir?",
+   "o": [
+    "Yatak odaları",
+    "Otomobil",
+    "Balkon",
+    "Bahçe"
+   ],
+   "c": 0,
+   "e": "Teknolojisiz bölgeler: oyun alanları, yatak odaları ve yemek yenen yerler."
+  },
+  {
+   "q": "8-12 yaş önerilerine göre sosyal medya konusunda ne yapılmalıdır?",
+   "o": [
+    "Bir an önce hesap açılmalı",
+    "Tanıtmakta acele edilmemeli",
+    "Sınırsız kullanılmalı",
+    "Gizlice izlenmeli"
+   ],
+   "c": 1,
+   "e": "Çocuğunuza sosyal medyayı tanıtmakta acele etmeyin; olgunluk, duygusal-sosyal beceri ve arkadaş baskısını değerlendirin."
+  },
+  {
+   "q": "Sunuma göre aynı anda birden fazla iş yapmak (çoklu görev) için ne söylenebilir?",
+   "o": [
+    "Çocuklar çok iyi yapar",
+    "Bir efsanedir",
+    "Sadece ergenler yapabilir",
+    "Dikkati artırır"
+   ],
+   "c": 1,
+   "e": "Kimse aynı anda birden fazla işi yapacak beceriye sahip değildir; çoklu görev bir efsanedir."
+  },
+  {
+   "q": "Okul öncesi çocuklar için ekranı sürekli kullanmaktan kaçınılması gereken biçim hangisidir?",
+   "o": [
+    "Birlikte izleme",
+    "Dijital emzik",
+    "İçerik üretme",
+    "Görüntülü konuşma"
+   ],
+   "c": 1,
+   "e": "Ekranları sürekli “dijital emzik” gibi kullanmaktan kaçının; çocukların duygularla başa çıkmasına izin verin."
+  },
+  {
+   "q": "Aşağıdakilerden hangisi teknoloji bağımlılığının tehlike işaretlerinden biridir?",
+   "o": [
+    "Kullanım süresini gizlemesi ya da yalan söylemesi",
+    "Kitap okuması",
+    "Arkadaşlarıyla parka gitmesi",
+    "Erken uyuması"
+   ],
+   "c": 0,
+   "e": "Kullanım süresini ebeveyn, öğretmen ya da terapistlerden gizlemesi veya yalan söylemesi bir tehlike işaretidir."
+  },
+  {
+   "q": "Motion Math: Hungry Guppy uygulaması hangi faydaya örnek olarak verilir?",
+   "o": [
+    "İnteraktif öğrenme",
+    "Görsel tercih",
+    "Bilgiye erişim",
+    "Farklılaşma"
+   ],
+   "c": 0,
+   "e": "Çocuk balığı doğru sayılarla besleyerek temel sayı kurallarını öğrenir; bu interaktif öğrenmenin örneğidir."
+  },
+  {
+   "q": "Sunumda önerilen kitap hangisidir?",
+   "o": [
+    "Dijital Dünyada Çocuk Büyütmek – Kristy Goodwin",
+    "Ekran Çağında Çocuk – Anonim",
+    "Bütün Beyinli Çocuk",
+    "Sessiz Bahar"
+   ],
+   "c": 0,
+   "e": "Kristy Goodwin'in “Dijital Dünyada Çocuk Büyütmek” kitabı önerilmektedir."
+  },
+  {
+   "q": "Teknolojinin zombi etkisine son vermek için ne yapılabilir?",
+   "o": [
+    "Daha uzun izletmek",
+    "İzledikten sonra soru sormak ve yanıt istemek",
+    "Sesi kısmak",
+    "Reklamları açmak"
+   ],
+   "c": 1,
+   "e": "Çocuklardan teknolojiyi kullandıktan sonra yanıt vermelerini istemek onları aktif kılar ve zombi etkisine son verir."
+  },
+  {
+   "q": "Dijital ebeveynlikte “tekno-ihmal” neyi ifade eder?",
+   "o": [
+    "Çocuğa hiç cihaz vermemek",
+    "Cihazlara kendimizi kaptırıp çocuğa yeterli dikkat vermemek",
+    "Cihazı tamir etmemek",
+    "Şifre kullanmamak"
+   ],
+   "c": 1,
+   "e": "Tekno-ihmal: dijital cihazlarımıza kendimizi kaptırıp çocuklarımıza yeterli dikkati vermememiz."
+  },
+  {
+   "q": "Sunumdaki uyku tablosuna göre 8-12 yaş ve ergenler kaç saat uyumalıdır?",
+   "o": [
+    "6-7 saat",
+    "7-9 saat",
+    "8-10 saat",
+    "11-14 saat"
+   ],
+   "c": 2,
+   "e": "8-12 yaş ve ergenler için 8-10 saat uyku önerilir."
+  },
+  {
+   "q": "Türkiye'deki yeni düzenlemeye göre sosyal medya hesabı açmanın alt yaş sınırı nedir?",
+   "o": [
+    "13",
+    "15",
+    "16",
+    "18"
+   ],
+   "c": 1,
+   "e": "15 yaşını doldurmamış çocuklara sosyal medya hizmeti sunulamaz; yaş doğrulaması e-Devlet üzerinden yapılacak."
+  },
+  {
+   "q": "Sunuma eklenen slayta göre iPad, iPhone, akıllı saat gibi kanıksanmış aletler için en önemli ölçüt nedir?",
+   "o": [
+    "Cihazın markası",
+    "Cihazın fiyatı",
+    "Kullanım biçimi: neden, ne zaman, nerede, ne kadar ve kiminle",
+    "Cihazın yeni model olması"
+   ],
+   "c": 2,
+   "e": "Marka değil, kullanım biçimi önemlidir; her cihaz için aynı sorular sorulmalıdır."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+TEKNOLOJİNİN BİLİNÇLİ KULLANIMI – SORU-CEVAP V8 (HIZLI EXE)
+Hazırlayan: Maral ANADOL
+
+ÇALIŞTIRMA
+- BilincliKullanim_SoruCevap.exe dosyasına çift tıklayın. Kurulum gerekmez.
+- Python, Ollama, yapay zekâ modeli ya da internet bağlantısı GEREKMEZ.
+- Uygulama kendi penceresinde açılır (Windows 10/11'de hazır gelen Microsoft Edge WebView2 kullanılır).
+  WebView2 yoksa uygulama otomatik olarak varsayılan tarayıcıda açılır.
+- İsterseniz tarayıcıda açmak için: BilincliKullanim_SoruCevap.exe --tarayici
+- Windows SmartScreen "Windows bilgisayarınızı korudu" uyarısı verirse:
+  "Ek bilgi" > "Yine de çalıştır" seçin (imzasız, yeni oluşturulmuş exe'lerde normaldir).
+
+ÖZELLİKLER
+1) Soru Sor: Serbest metinle soru sorun; cevap anında gelir.
+   - Türkçe karakter ve yazım hatası toleransı (ör. "yurutucu islev", "çoucklar", "naısl" de anlaşılır)
+   - Yaş algılama: "3 yaşındaki çocuğum günde 3 saat tablet izliyor" gibi sorularda
+     yaş grubunu bulur, sunumdaki sınırla karşılaştırıp değerlendirme yapar.
+   - Bağlam: "Peki 4 yaş için?" gibi devam sorularında önceki soruyu dikkate alır.
+   - Düzeltme: "Bunu sormadım ama ... sordum" yazarsanız önceki cevabı eler ve asıl sorunuza yanıt verir.
+   - Önceki cevaba dayalı sorular: "Yaşa göre denge kısmını madde madde yaz" gibi sorularda
+     son cevaplardaki ilgili bölümü bulup gösterir.
+   - Ayrıntı soruları: "Oyun fiziksel gelişimi artırır mı?" gibi evet/hayır sorularında
+     sunum metnindeki ilgili cümleyi bulup kısa ve net (Evet/Hayır + açıklama) cevap verir.
+   - Teknolojik aletler: Akıllı saat, VR gözlüğü, oyun konsolu, sesli asistan, kulaklık, robot oyuncak gibi
+     cihazlar sorulduğunda sunumdaki ilkeleri o cihaza uygulayarak cevap verir (yaş belirtilirse yaşa göre).
+   - Kişiye özel: "Kızımın adı Serli, 14 yaşında olacak..." gibi sorularda çocuğun adını ve yaşını kullanarak
+     o yaşta karşılaşılabilecek teknolojik sıkıntıları ve takvimi (ör. 15 yaş sosyal medya sınırı) anlatır.
+   - Sunumda olmayan konular için uydurma cevap vermez; yakın konuları önerir.
+   - Her cevapta kaynağı (Sunumdan / Ek bilgi), ilgili sorular ve yanıt süresi görünür.
+   - "Sesli oku" düğmesi (Windows'ta Türkçe ses yüklüyse).
+2) Tüm Konular: 14 başlık altında 103 soru-cevap (13 yaş ve üstü bölümü dahil); arama kutusuyla filtreleme.
+3) Bilgi Yarışması: 39 çoktan seçmeli soru; her turda rastgele 10 soru, açıklamalı geri bildirim,
+   en iyi skor kaydı. Klavye: A/B/C/D veya 1-4 ile cevap, Enter ile sonraki soru.
+4) A− / A+ ile yazı boyutu (sunum modu), ay simgesiyle koyu/açık tema.
+
+PERFORMANS (V7 ile karşılaştırma)
+                          V7 (Python + Ollama)              V8 (bu exe)
+Gereksinim                Python 3.13 + Ollama + ~1 GB model  Yok (tek dosya, ~6,8 MB)
+Cevap süresi              Model hızına bağlı, saniyeler       Ortalama 0,24 ms (test: 1.863 sorgu)
+Açılış                    Ollama + model yükleme              Anında (bilgi bankası ~30 ms)
+Doğruluk                  Model uydurabilir/kesik cevap      Cevaplar önceden doğrulanmış metin
+Test başarısı             -                                   600+ farklı soru kalıbında %99 doğru eşleşme
+İnternet                  Gerekmez                            Gerekmez
+
+İÇERİĞİ GÜNCELLEME (isteğe bağlı, yeniden derleme gerekmez)
+- "bilgi_bankasi_DUZENLE.json" dosyasının adını "bilgi_bankasi.json" yapın ve exe ile aynı klasörde tutun.
+- Dosyayı Not Defteri ile düzenleyebilirsiniz: "qa" bölümünde soru (q), alternatif sorular (alt),
+  anahtar kelimeler (kw) ve cevap (a); "quiz" bölümünde yarışma soruları bulunur.
+- Dosyada yazım hatası olursa uygulama otomatik olarak yerleşik bilgi bankasını kullanır.
+
+KAYNAKLAR
+- Ana kaynak: "Teknolojinin Bilinçli Kullanımı – Dijital Çağda Ebeveyn Olmak" sunumu
+  (Kristy Goodwin, "Dijital Dünyada Çocuk Büyütmek" kitabına dayanır).
+- Ek bilgiler ("Ek bilgi" etiketiyle gösterilir): DSÖ 2019 5 yaş altı kılavuzu,
+  Amerikan Pediatri Akademisi önerileri, Türkiye'deki 2026 sosyal medya yaş düzenlemesi (haber kaynakları).
